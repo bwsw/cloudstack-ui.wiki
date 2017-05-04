@@ -2,4 +2,4 @@
 
 |ID|Title|Scores|Release|Status|
 |---|---|---|---|---|
-|1|bla|blaaaaa|blaaaaa|b|aaa|
+|1|User must have an opportunity to schedule repeating snapshots of the selected VM drive|High||to do|
