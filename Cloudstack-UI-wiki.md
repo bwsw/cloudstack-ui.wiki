@@ -1,5 +1,6 @@
-1.[Ongoing Project Requirements](Project-Requirements)
+1. [Ongoing Project Requirements](Project-Requirements)
 
-2.Testing documentation
+2. Testing documentation
+
 *[Test cases](Test-cases)
 *[Checklists](Checklists)
