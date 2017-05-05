@@ -1,3 +1,3 @@
-1. [Ongoing Project Requirements](Project-requirements)
+1. [Ongoing Project Requirements](Project-Requirements)
 
-2. [Testing documentation](Testing-documentation)
+2. [Testing Documentation](Testing-Documentation)
