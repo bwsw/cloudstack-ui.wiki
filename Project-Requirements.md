@@ -1,4 +1,4 @@
-### Functional requirements
+### Functional Requirements
 
 |ID|Title|Scores|Release|Ticket|Status|
 |---|---|---|---|---|---|
