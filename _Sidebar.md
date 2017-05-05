@@ -1,4 +1,4 @@
-**1. [Ongoing Project Requirements](https://github.com/bwsw/cloudstack-ui/wiki/Project-Requirements)**
+**1. [Project Requirements](https://github.com/bwsw/cloudstack-ui/wiki/Project-Requirements)**
 
 **2. Testing documentation**
    * [Checklists](https://github.com/bwsw/cloudstack-ui/wiki/Checklists)
