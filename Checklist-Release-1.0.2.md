@@ -1,1 +1,2 @@
-Checklist Release 1.0.2
+|ID|TС ID/# ticket|Description|Test result Chrome|Test result Mozilla Firefox|Test result Safari|
+|---|---|---|---|---|---|
