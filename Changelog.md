@@ -13,6 +13,7 @@ Features, enhancements
 |[#118](https://github.com/bwsw/cloudstack-ui/issues/118)|The word "View" was removed from sidebar tabs|
 |||
 
+
 Bugs fixed
 
 |#ticket|What was done|
