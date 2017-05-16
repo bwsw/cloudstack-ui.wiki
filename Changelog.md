@@ -11,8 +11,8 @@ Features, enhancements
 |[#40](https://github.com/bwsw/cloudstack-ui/issues/40)|If there are no spare drives, Creation form opens immediately|
 |[#60](https://github.com/bwsw/cloudstack-ui/issues/60)|"No group" is added to VM filtering|
 |[#118](https://github.com/bwsw/cloudstack-ui/issues/118)|The word "View" was removed from sidebar tabs|
-|[#34](https://github.com/bwsw/cloudstack-ui/issues/34)|Volume attaching to VM from VM sidebar is supported ???|
-|[#115](https://github.com/bwsw/cloudstack-ui/issues/115)|Dialogs width for Reset VM password, New generated VM password are changed ???|
+|[#34](https://github.com/bwsw/cloudstack-ui/issues/34)|Volume attaching to VM from VM sidebar is supported|
+|[#115](https://github.com/bwsw/cloudstack-ui/issues/115)|Dialogs width for Reset VM password, New generated VM password are changed|
 
 
 Bugs fixed
@@ -22,7 +22,4 @@ Bugs fixed
 |[#112](https://github.com/bwsw/cloudstack-ui/issues/112)|Mouse is now arrow when hover the general bar of the Image (template or ISO) in the sidebar|
 |[#117](https://github.com/bwsw/cloudstack-ui/issues/117)|Russian translation for Service Offering is changed|
 |[#119](https://github.com/bwsw/cloudstack-ui/issues/119)|Space in VM View area between Group By Colors and States is fixed|
-|||
-|||
-|||
-|||
+
