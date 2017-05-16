@@ -11,7 +11,8 @@ Features, enhancements
 |[#40](https://github.com/bwsw/cloudstack-ui/issues/40)|If there are no spare drives, Creation form opens immediately|
 |[#60](https://github.com/bwsw/cloudstack-ui/issues/60)|"No group" is added to VM filtering|
 |[#118](https://github.com/bwsw/cloudstack-ui/issues/118)|The word "View" was removed from sidebar tabs|
-|||
+|[#34](https://github.com/bwsw/cloudstack-ui/issues/34)|Volume attaching to VM from VM sidebar is supported ???|
+|[#34](https://github.com/bwsw/cloudstack-ui/issues/34)| ???|
 
 
 Bugs fixed
