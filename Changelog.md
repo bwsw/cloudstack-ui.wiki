@@ -12,3 +12,9 @@ Features, enhancements
 |[#60](https://github.com/bwsw/cloudstack-ui/issues/60)|"No group" is added to VM filtering|
 |[#118](https://github.com/bwsw/cloudstack-ui/issues/118)|The word "View" was removed from sidebar tabs|
 |||
+
+Bugs fixed
+|#ticket|What was done|
+|---|---|
+|||
+|||
