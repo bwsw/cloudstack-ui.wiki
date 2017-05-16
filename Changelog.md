@@ -7,8 +7,8 @@ Features, enhancements
 |[#4](https://github.com/bwsw/cloudstack-ui/issues/4)|Firewall template can be done from mixed sources, system opens edit dialogue immediately|
 |[#6](https://github.com/bwsw/cloudstack-ui/issues/6)|Calendar control supports two types of weeks: Sunday - Saturday and Monday - Sunday|
 |[#31](https://github.com/bwsw/cloudstack-ui/issues/31)|Images section detailed sidebar is updated|
-|||
-|||
-|||
-|||
+|[#35](https://github.com/bwsw/cloudstack-ui/issues/35)|Custom free-form description for VM and volume is supported|
+|[#40](https://github.com/bwsw/cloudstack-ui/issues/40)|If there are no spare drives, Creation form opens immediately|
+|[#60](https://github.com/bwsw/cloudstack-ui/issues/60)|"No group" is added to VM filtering|
+|[#118](https://github.com/bwsw/cloudstack-ui/issues/118)|The word "View" was removed from sidebar tabs|
 |||
