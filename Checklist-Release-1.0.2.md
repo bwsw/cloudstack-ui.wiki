@@ -1,8 +1,21 @@
 |ID|TС ID/ #ticket|Description|Test result Chrome|Test result Mozilla Firefox|Test result Safari|
 |---|---|---|---|---|---|
 |1|[#139](https://github.com/bwsw/cloudstack-ui/issues/139)|In the Russian-language layout names of the VM statuses must be English, not russian||||
-|2||||||
-|3||||||
-|4||||||
-|5||||||
-|6||||||
+|2|[#136](https://github.com/bwsw/cloudstack-ui/issues/136)|There is no error message when you try to create a template with an existing name||||
+|3|[#129](https://github.com/bwsw/cloudstack-ui/issues/129)|Can't resize the root disk||||
+|4|[#127](https://github.com/bwsw/cloudstack-ui/issues/127)|The color of any selected value in the drop-down list does not match the color scheme||||
+|5|[#126](https://github.com/bwsw/cloudstack-ui/issues/126)|When creating template from snapshot the template does not appear in Images (templates) section||||
+|6|[#99](https://github.com/bwsw/cloudstack-ui/issues/99)|Icon font not loading in Safari||||
+|7|[#144](https://github.com/bwsw/cloudstack-ui/issues/144)|VM view / Localization problem "Прочитанно с диска"||||
+|8|[#132](https://github.com/bwsw/cloudstack-ui/issues/132)|when mouse is above the long name the tooltip is being hidden behind entities that are lower||||
+|9|[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|It is necessary to bring the appearance of filtration to uniformity.||||
+|10|[#106](https://github.com/bwsw/cloudstack-ui/issues/106)|Ability to use domain when login||||
+|11|[#121](https://github.com/bwsw/cloudstack-ui/issues/121)|Add to account settings session feature to allow user set inactivity timeout in minutes ||||
+|12|[#56](https://github.com/bwsw/cloudstack-ui/issues/56)|Make color pickers more obvious||||
+|13|[#47](https://github.com/bwsw/cloudstack-ui/issues/47)|Save forms data||||
+|14|[#43](https://github.com/bwsw/cloudstack-ui/issues/43)|Add proper redirection after login page||||
+|15|[#33](https://github.com/bwsw/cloudstack-ui/issues/33)|Main view area layout||||
+|16|[#24](https://github.com/bwsw/cloudstack-ui/issues/24)|Add API section in Settings||||
+|17|[#13](https://github.com/bwsw/cloudstack-ui/issues/13)|Disk properties for attached drives||||
+|18|[#8](https://github.com/bwsw/cloudstack-ui/issues/8)|Action log filtering according to action type and text||||
+|19|[#140](https://github.com/bwsw/cloudstack-ui/issues/140)|No message when password has been changed ||||
