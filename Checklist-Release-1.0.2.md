@@ -1,6 +1,6 @@
 |ID|TС ID/ #ticket|Description|Test result Chrome|Test result Mozilla Firefox|Test result Safari|
 |---|---|---|---|---|---|
-|1|[#139](https://github.com/bwsw/cloudstack-ui/issues/139)|In the Russian-language layout names of the VM statuses must be English, not russian||||
+|1|[BUG#139](https://github.com/bwsw/cloudstack-ui/issues/139)|In the Russian-language layout names of the VM statuses must be English, not russian||||
 |2|[#136](https://github.com/bwsw/cloudstack-ui/issues/136)|There is no error message when you try to create a template with an existing name||||
 |3|[#129](https://github.com/bwsw/cloudstack-ui/issues/129)|Can't resize the root disk||||
 |4|[#127](https://github.com/bwsw/cloudstack-ui/issues/127)|The color of any selected value in the drop-down list does not match the color scheme||||
@@ -9,9 +9,9 @@
 |7|[#144](https://github.com/bwsw/cloudstack-ui/issues/144)|VM view / Localization problem "Прочитанно с диска"||||
 |8|[#132](https://github.com/bwsw/cloudstack-ui/issues/132)|when mouse is above the long name the tooltip is being hidden behind entities that are lower||||
 |9|[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|It is necessary to bring the appearance of filtration to uniformity.||||
-|10|[#106](https://github.com/bwsw/cloudstack-ui/issues/106)|Ability to use domain when login||||
+|10|[REQ#106](https://github.com/bwsw/cloudstack-ui/issues/106)|Ability to use domain when login||||
 |11|[#121](https://github.com/bwsw/cloudstack-ui/issues/121)|Add to account settings session feature to allow user set inactivity timeout in minutes ||||
-|12|[#56](https://github.com/bwsw/cloudstack-ui/issues/56)|Make color pickers more obvious||||
+|12|[ENH#56](https://github.com/bwsw/cloudstack-ui/issues/56)|Make color pickers more obvious||||
 |13|[#47](https://github.com/bwsw/cloudstack-ui/issues/47)|Save forms data||||
 |14|[#43](https://github.com/bwsw/cloudstack-ui/issues/43)|Add proper redirection after login page||||
 |15|[#33](https://github.com/bwsw/cloudstack-ui/issues/33)|Main view area layout||||
