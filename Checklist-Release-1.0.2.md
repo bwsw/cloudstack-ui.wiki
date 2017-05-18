@@ -9,8 +9,8 @@
 |7|[#144](https://github.com/bwsw/cloudstack-ui/issues/144)|VM view / Localization problem "Прочитанно с диска"||||
 |8|[#132](https://github.com/bwsw/cloudstack-ui/issues/132)|when mouse is above the long name the tooltip is being hidden behind entities that are lower||||
 |9|[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|It is necessary to bring the appearance of filtration to uniformity.||||
-|10|[REQ#106](https://github.com/bwsw/cloudstack-ui/issues/106) TC1|Ability to use domain when login||||
-|11|[REQ#121](https://github.com/bwsw/cloudstack-ui/issues/121) TC2|Add to account settings session feature to allow user set inactivity timeout in minutes ||||
+|10|[REQ#106](https://github.com/bwsw/cloudstack-ui/issues/106) [TC #1](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)|Ability to use domain when login||||
+|11|[REQ#121](https://github.com/bwsw/cloudstack-ui/issues/121) [TC #2](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)|Add to account settings session feature to allow user set inactivity timeout in minutes ||||
 |12|[ENH#56](https://github.com/bwsw/cloudstack-ui/issues/56)|Make color pickers more obvious||||
 |13|[#47](https://github.com/bwsw/cloudstack-ui/issues/47)|Save forms data||||
 |14|[#43](https://github.com/bwsw/cloudstack-ui/issues/43)|Add proper redirection after login page||||
