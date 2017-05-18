@@ -18,4 +18,4 @@
 |16|[enh#24](https://github.com/bwsw/cloudstack-ui/issues/24)|Add API section in Settings||||
 |17|[enh#13](https://github.com/bwsw/cloudstack-ui/issues/13)|Disk properties for attached drives||||
 |18|[enh#8](https://github.com/bwsw/cloudstack-ui/issues/8)|Action log filtering according to action type and text||||
-|19|[#140](https://github.com/bwsw/cloudstack-ui/issues/140)|No message when password has been changed ||||
+|19|[enh#140](https://github.com/bwsw/cloudstack-ui/issues/140)|No message when password has been changed ||||
