@@ -7,7 +7,7 @@
 |5|[bug#126](https://github.com/bwsw/cloudstack-ui/issues/126)|When creating template from snapshot the template does not appear in Images (templates) section||||
 |6|[bug#99](https://github.com/bwsw/cloudstack-ui/issues/99)|Icon font not loading in Safari||||
 |7|[bug#144](https://github.com/bwsw/cloudstack-ui/issues/144)|VM view / Localization problem "Прочитанно с диска"|passed|passed||
-|8|[bug#132](https://github.com/bwsw/cloudstack-ui/issues/132)|when mouse is above the long name the tooltip is being hidden behind entities that are lower|failed|failed||
+|8|[bug#132](https://github.com/bwsw/cloudstack-ui/issues/132)|when mouse is above the long name the tooltip is being hidden behind entities that are lower|failed reopened [bug#132](https://github.com/bwsw/cloudstack-ui/issues/132)|failed reopened [bug#132](https://github.com/bwsw/cloudstack-ui/issues/132)||
 |9|[bug#130](https://github.com/bwsw/cloudstack-ui/issues/130)|It is necessary to bring the appearance of filtration to uniformity.|passed|passed||
 |10|[req#106](https://github.com/bwsw/cloudstack-ui/issues/106) [TC #1](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)|Ability to use domain when login||||
 |11|[req#121](https://github.com/bwsw/cloudstack-ui/issues/121) [TC #2](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)|Add to account settings session feature to allow user set inactivity timeout in minutes ||||
