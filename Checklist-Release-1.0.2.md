@@ -15,7 +15,7 @@
 |13|[enh#47](https://github.com/bwsw/cloudstack-ui/issues/47)|Save forms data|passed|passed||
 |14|[enh#43](https://github.com/bwsw/cloudstack-ui/issues/43)|Add proper redirection after login page||||
 |15|[enh#33](https://github.com/bwsw/cloudstack-ui/issues/33)|Main view area layout|passed|passed||
-|16|[enh#24](https://github.com/bwsw/cloudstack-ui/issues/24)|Add API section in Settings||||
+|16|[enh#24](https://github.com/bwsw/cloudstack-ui/issues/24)|Add API section in Settings|passed, but [#156](https://github.com/bwsw/cloudstack-ui/issues/156)|passed, but [#156](https://github.com/bwsw/cloudstack-ui/issues/156)||
 |17|[enh#13](https://github.com/bwsw/cloudstack-ui/issues/13)|Disk properties for attached drives||||
 |18|[enh#8](https://github.com/bwsw/cloudstack-ui/issues/8)|Action log filtering according to action type and text||||
 |19|[enh#140](https://github.com/bwsw/cloudstack-ui/issues/140)|No message when password has been changed |passed|passed||
