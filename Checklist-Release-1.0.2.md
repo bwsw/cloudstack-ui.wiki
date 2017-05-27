@@ -10,7 +10,7 @@
 |8|[bug#132](https://github.com/bwsw/cloudstack-ui/issues/132)|when mouse is above the long name the tooltip is being hidden behind entities that are lower|failed reopened [bug#132](https://github.com/bwsw/cloudstack-ui/issues/132)|failed reopened [bug#132](https://github.com/bwsw/cloudstack-ui/issues/132)||
 |9|[bug#130](https://github.com/bwsw/cloudstack-ui/issues/130)|It is necessary to bring the appearance of filtration to uniformity.|passed|passed||
 |10|[req#106](https://github.com/bwsw/cloudstack-ui/issues/106) [TC #1](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)|Ability to use domain when login||||
-|11|[req#121](https://github.com/bwsw/cloudstack-ui/issues/121) [TC #2](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)|Add to account settings session feature to allow user set inactivity timeout in minutes ||||
+|11|[req#121](https://github.com/bwsw/cloudstack-ui/issues/121) [TC #2](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)|Add to account settings session feature to allow user set inactivity timeout in minutes |passed|||
 |12|[enh#56](https://github.com/bwsw/cloudstack-ui/issues/56)|Make color pickers more obvious|passed|passed||
 |13|[enh#47](https://github.com/bwsw/cloudstack-ui/issues/47)|Save forms data|passed|passed||
 |14|[enh#43](https://github.com/bwsw/cloudstack-ui/issues/43)|Add proper redirection after login page||||
