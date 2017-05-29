@@ -17,4 +17,3 @@
 |15|[enh#52](https://github.com/bwsw/cloudstack-ui/issues/52)|Page reload mechanism||||
 |16|[enh#50](https://github.com/bwsw/cloudstack-ui/issues/50)|Upgrade VM Group management||||
 |17|[enh#13](https://github.com/bwsw/cloudstack-ui/issues/13)|Disk properties for attached drives||||
-|18|[prp#5](https://github.com/bwsw/cloudstack-ui/issues/5)|Make it possible to add comments to Firewall templates rules||||
