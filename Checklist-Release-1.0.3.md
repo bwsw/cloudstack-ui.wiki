@@ -1,5 +1,6 @@
 |ID|TС ID/ #ticket|Description|Test result Chrome|Test result Mozilla Firefox|Test result Safari|
 |---|---|---|---|---|---|
+|1|[bug#166](https://github.com/bwsw/cloudstack-ui/issues/166)|Firewall template description must be optional field|||||
 |1|[bug#136](https://github.com/bwsw/cloudstack-ui/issues/136)|There is no error message when you try to create a template with an existing name||||
 |4|[bug#127](https://github.com/bwsw/cloudstack-ui/issues/127)|The color of any selected value in the drop-down list does not match the color scheme||||
 |6|[bug#99](https://github.com/bwsw/cloudstack-ui/issues/99)|Icon font not loading in Safari||||
