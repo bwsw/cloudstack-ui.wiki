@@ -33,5 +33,12 @@ Features, Enhancements
 |[#8](https://github.com/bwsw/cloudstack-ui/issues/8)|Action log has a filtering according to action type and text|
 |[#24](https://github.com/bwsw/cloudstack-ui/issues/24)|There is API section in Settings|
 |[#33](https://github.com/bwsw/cloudstack-ui/issues/33)|Main view area layout is upgraded|
+|[#47](https://github.com/bwsw/cloudstack-ui/issues/47)|Forms save data (when entering data and receiving error message, data is saved)|
+|[#56](https://github.com/bwsw/cloudstack-ui/issues/56)|Color pickers are upgraded|
+|[#121](https://github.com/bwsw/cloudstack-ui/issues/121)|There is a Session timeout in Settings that allows user to set inactivity timeout in minutes|
+|[#140](https://github.com/bwsw/cloudstack-ui/issues/140)|Message appears when password has been changed|
+|[#87](https://github.com/bwsw/cloudstack-ui/issues/87)|TranslateService is used inside NotificationService|
+|[#101](https://github.com/bwsw/cloudstack-ui/issues/101)|Better docker container bootstrap diagnosis|
+|[#142](https://github.com/bwsw/cloudstack-ui/issues/142)|Automated build is implemented|
 
 
