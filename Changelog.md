@@ -24,7 +24,7 @@ Bugs fixed
 |[#119](https://github.com/bwsw/cloudstack-ui/issues/119)|Space in VM View area between Group By Colors and States is fixed|
 
 
-
+--
 **Release 1.0.2**
 
 Features, enhancements
