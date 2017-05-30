@@ -21,12 +21,12 @@ Bugs fixed
 |---|---|
 |[#112](https://github.com/bwsw/cloudstack-ui/issues/112)|Mouse is now arrow when hover the general bar of the Image (template or ISO) in the sidebar|
 |[#117](https://github.com/bwsw/cloudstack-ui/issues/117)|Russian translation for Service Offering is changed|
-|[#119](https://github.com/bwsw/cloudstack-ui/issues/119)|Space in VM View area between Group By Colors and States is fixed|--
---
+|[#119](https://github.com/bwsw/cloudstack-ui/issues/119)|Space in VM View area between Group By Colors and States is fixed|------
+
 
 **Release 1.0.2**
 
-Features, enhancements
+Features, Enhancements
 
 |#ticket|What was done|
 |---|---|
