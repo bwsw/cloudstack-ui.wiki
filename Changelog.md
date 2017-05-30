@@ -23,7 +23,7 @@ Bugs fixed
 |[#117](https://github.com/bwsw/cloudstack-ui/issues/117)|Russian translation for Service Offering is changed|
 |[#119](https://github.com/bwsw/cloudstack-ui/issues/119)|Space in VM View area between Group By Colors and States is fixed|--
 
-
+---
 
 **Release 1.0.2**
 
