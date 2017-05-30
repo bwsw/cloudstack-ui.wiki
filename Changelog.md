@@ -46,8 +46,9 @@ Bugs fixed
 |#ticket|What was done|
 |---|---|
 |[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|Filtration boxes (texts) have been uniformed|
-|[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|VM statuses In the Russian-language layout are translated properly |
+|[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|VM statuses In the Russian-language layout are translated properly|
 |[#144](https://github.com/bwsw/cloudstack-ui/issues/144)|VM view/Localization problem is fixed|
+|[#156](https://github.com/bwsw/cloudstack-ui/issues/156)|Settings fields display bug is fixed|
 |[#157](https://github.com/bwsw/cloudstack-ui/issues/157)|Spare drives attachment to VM problem is fixed|
 
 
