@@ -45,6 +45,7 @@ Bugs fixed
 
 |#ticket|What was done|
 |---|---|
+|[#129](https://github.com/bwsw/cloudstack-ui/issues/129)|Root disk resize problem is fixed|
 |[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|Filtration boxes (texts) have been uniformed|
 |[#130](https://github.com/bwsw/cloudstack-ui/issues/130)|VM statuses In the Russian-language layout are translated properly|
 |[#144](https://github.com/bwsw/cloudstack-ui/issues/144)|VM view/Localization problem is fixed|
