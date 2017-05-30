@@ -23,3 +23,16 @@ Bugs fixed
 |[#117](https://github.com/bwsw/cloudstack-ui/issues/117)|Russian translation for Service Offering is changed|
 |[#119](https://github.com/bwsw/cloudstack-ui/issues/119)|Space in VM View area between Group By Colors and States is fixed|
 
+
+
+**Release 1.0.2**
+
+Features, enhancements
+
+|#ticket|What was done|
+|---|---|
+|[#8](https://github.com/bwsw/cloudstack-ui/issues/8)|Action log has a filtering according to action type and text|
+|[#24](https://github.com/bwsw/cloudstack-ui/issues/24)|There is API section in Settings|
+|[#33](https://github.com/bwsw/cloudstack-ui/issues/33)|Main view area layout is upgraded|
+
+
