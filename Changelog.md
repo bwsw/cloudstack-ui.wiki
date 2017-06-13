@@ -56,6 +56,7 @@ Bugs fixed
 **Release 1.0.3**
 
 Features, Enhancements
+
 |#ticket|What was done|
 |---|---|
 |[#13](https://github.com/bwsw/cloudstack-ui/issues/13)|Disk properties for attached drives are displayed|
@@ -70,6 +71,7 @@ Features, Enhancements
 |[#186](https://github.com/bwsw/cloudstack-ui/issues/186)|Blur fixes are removed|
 
 Bugs fixed
+
 |#ticket|What was done|
 |---|---|
 |[#166](https://github.com/bwsw/cloudstack-ui/issues/166)|Firewall template description must be optional field|
