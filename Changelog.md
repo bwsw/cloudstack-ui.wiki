@@ -61,12 +61,12 @@ Features, Enhancements
 |---|---|
 |[#166](https://github.com/bwsw/cloudstack-ui/issues/166)|Firewall template description must be optional field|
 |[#151](https://github.com/bwsw/cloudstack-ui/issues/151)|Add error handling to volume attachment in VM details|
-|[#132(https://github.com/bwsw/cloudstack-ui/issues/132)|When mouse is above long name, tooltip is hidden behind entities that are lower|
-|[#179(https://github.com/bwsw/cloudstack-ui/issues/179)|Vm View / Disk Pane / Disk Properties wrong localization message|
-|[#191(https://github.com/bwsw/cloudstack-ui/issues/191)|Unify text titles in Selects|
-|[#110(https://github.com/bwsw/cloudstack-ui/issues/110)|VM list "blinks" before loading actual filtering choice|
-|[#158(https://github.com/bwsw/cloudstack-ui/issues/158)|Can't see the selected entity in the Firewall rules for VM window|
-|[#99(https://github.com/bwsw/cloudstack-ui/issues/99)|Icon font is not loaded in Safari|
+|[#132](https://github.com/bwsw/cloudstack-ui/issues/132)|When mouse is above long name, tooltip is hidden behind entities that are lower|
+|[#179](https://github.com/bwsw/cloudstack-ui/issues/179)|Vm View / Disk Pane / Disk Properties wrong localization message|
+|[#191](https://github.com/bwsw/cloudstack-ui/issues/191)|Unify text titles in Selects|
+|[#110](https://github.com/bwsw/cloudstack-ui/issues/110)|VM list "blinks" before loading actual filtering choice|
+|[#158](https://github.com/bwsw/cloudstack-ui/issues/158)|Can't see the selected entity in the Firewall rules for VM window|
+|[#99](https://github.com/bwsw/cloudstack-ui/issues/99)|Icon font is not loaded in Safari|
 
 
 
