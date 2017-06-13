@@ -74,14 +74,14 @@ Bugs fixed
 
 |#ticket|What was done|
 |---|---|
-|[#166](https://github.com/bwsw/cloudstack-ui/issues/166)|Firewall template description must be optional field|
-|[#151](https://github.com/bwsw/cloudstack-ui/issues/151)|Add error handling to volume attachment in VM details|
-|[#132](https://github.com/bwsw/cloudstack-ui/issues/132)|When mouse is above long name, tooltip is hidden behind entities that are lower|
-|[#179](https://github.com/bwsw/cloudstack-ui/issues/179)|Vm View / Disk Pane / Disk Properties wrong localization message|
-|[#191](https://github.com/bwsw/cloudstack-ui/issues/191)|Unify text titles in Selects|
-|[#110](https://github.com/bwsw/cloudstack-ui/issues/110)|VM list "blinks" before loading actual filtering choice|
-|[#158](https://github.com/bwsw/cloudstack-ui/issues/158)|Can't see the selected entity in the Firewall rules for VM window|
-|[#99](https://github.com/bwsw/cloudstack-ui/issues/99)|Icon font is not loaded in Safari|
+|[#166](https://github.com/bwsw/cloudstack-ui/issues/166)|Firewall template description became optional field|
+|[#151](https://github.com/bwsw/cloudstack-ui/issues/151)|Error handling was added to volume attachment in VM details|
+|[#132](https://github.com/bwsw/cloudstack-ui/issues/132)|Tooltip hiding behind entities that are lower is fixed|
+|[#179](https://github.com/bwsw/cloudstack-ui/issues/179)|Vm View/Disk Pane/Disk Properties wrong localization message is fixed|
+|[#191](https://github.com/bwsw/cloudstack-ui/issues/191)|Text titles in Selects is unified|
+|[#110](https://github.com/bwsw/cloudstack-ui/issues/110)|VM list "blinking" problem is fixed|
+|[#158](https://github.com/bwsw/cloudstack-ui/issues/158)|Selected entity displaying in Firewall rules window is fixed|
+|[#99](https://github.com/bwsw/cloudstack-ui/issues/99)|Safari: Icon font loading problem is fixed|
 
 
 
