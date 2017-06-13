@@ -56,7 +56,20 @@ Bugs fixed
 **Release 1.0.3**
 
 Features, Enhancements
+|#ticket|What was done|
+|---|---|
+|[#13](https://github.com/bwsw/cloudstack-ui/issues/13)|Disk properties for attached drives are displayed|
+|[#43](https://github.com/bwsw/cloudstack-ui/issues/43)|Proper redirection after login page is added|
+|[#167](https://github.com/bwsw/cloudstack-ui/issues/167)|Russian locale message in firewall template form is changed|
+|[#141](https://github.com/bwsw/cloudstack-ui/issues/141)|VM is created with default name even when user deletes proposed name|
+|[#159](https://github.com/bwsw/cloudstack-ui/issues/159)|"Name" field is highlighted when a number of characters exceeds available value|
+|[#46](https://github.com/bwsw/cloudstack-ui/issues/46)|There are no duplicated API calls|
+|[#52](https://github.com/bwsw/cloudstack-ui/issues/52)|Page reload mechanism is upgraded|
+|[#162](https://github.com/bwsw/cloudstack-ui/issues/162)|Settings layout is upgraded|
+|[#180](https://github.com/bwsw/cloudstack-ui/issues/180)|Information organization in VM details (Storage) and Spare drives details is upgraded|
+|[#186](https://github.com/bwsw/cloudstack-ui/issues/186)|Blur fixes are removed|
 
+Bugs fixed
 |#ticket|What was done|
 |---|---|
 |[#166](https://github.com/bwsw/cloudstack-ui/issues/166)|Firewall template description must be optional field|
