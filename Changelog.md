@@ -61,7 +61,6 @@ Bugs fixed
 ---
 
 ## [Release 1.0.1](https://github.com/bwsw/cloudstack-ui/milestone/2?closed=1)
-
 Features, enhancements
 
 |#ticket|What was done|
