@@ -30,7 +30,7 @@ Bugs fixed
 |[#99](https://github.com/bwsw/cloudstack-ui/issues/99)|Safari: Icon font loading problem is fixed|
 
 ---
-**Release 1.0.2**
+## [Release 1.0.2](https://github.com/bwsw/cloudstack-ui/milestone/3?closed=1)
 
 Features, Enhancements
 
