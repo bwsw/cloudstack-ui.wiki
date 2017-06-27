@@ -4,11 +4,30 @@ Features, Enhancements
 
 |#ticket|What was done|
 |---|---|
+|[#183](https://github.com/bwsw/cloudstack-ui/issues/183)|Snapshot description is implemented|
+|[#120](https://github.com/bwsw/cloudstack-ui/issues/120)|Affinity group changing is implemented|
+|[#192](https://github.com/bwsw/cloudstack-ui/issues/192)|API key regeneration is implemented|
+|[#106](https://github.com/bwsw/cloudstack-ui/issues/106)|Ability to use domain when login is implemented|
+|[#114](https://github.com/bwsw/cloudstack-ui/issues/114)|Images area sidebar is upgraded|
+|[#214](https://github.com/bwsw/cloudstack-ui/issues/214)|Notification box is moved to the left if right sidebar is opened|
+|[#50](https://github.com/bwsw/cloudstack-ui/issues/50)|VM Group editing is upgraded|
+|[#168](https://github.com/bwsw/cloudstack-ui/issues/168)|VM color picker is expanded|
+
+
+
+
 
 Bugs fixed
 
 |#ticket|What was done|
 |---|---|
+|[#174](https://github.com/bwsw/cloudstack-ui/issues/174)|"Insufficient resources" error when clicking VM creation button is fixed|
+|[#138](https://github.com/bwsw/cloudstack-ui/issues/138)|Cursor activity in login form in Chrome browser is fixed|
+|[#209](https://github.com/bwsw/cloudstack-ui/issues/209)|Preloader picture position is fixed|
+|[#128](https://github.com/bwsw/cloudstack-ui/issues/128)|Checkboxes in Snapshot creation dialogue are improved|
+|[#160](https://github.com/bwsw/cloudstack-ui/issues/160)|VM description problems are fixed|
+|[#196](https://github.com/bwsw/cloudstack-ui/issues/196)|NOT_LOGGED_IN message problem is fixed|
+|[#177](https://github.com/bwsw/cloudstack-ui/issues/177)|Tooltip problems in Safari Browser are fixed|
 
 ---
 ## [Release 1.0.3](https://github.com/bwsw/cloudstack-ui/milestone/4?closed=1)
