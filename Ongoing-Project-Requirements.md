@@ -8,7 +8,7 @@
 |4|User must have an opportunity to change affinity group of VM|High|Rel.1.0.4|[#120](https://github.com/bwsw/cloudstack-ui/issues/120)|done|
 |5|User must have an opportunity to add a description to Snapshot|High|Rel.1.0.4|[#183](https://github.com/bwsw/cloudstack-ui/issues/183)|done|
 |6|User must have an opportunity to regenerate API keys|High|Rel.1.0.4|[#192](https://github.com/bwsw/cloudstack-ui/issues/192)|done|
-|7|User must have an opportunity to (re)set SSH keys for VM|High|Rel.1.0.4|[#116](https://github.com/bwsw/cloudstack-ui/issues/116)|to do|
+|7|User must have an opportunity to (re)set SSH keys for VM|High|Rel.1.0.5|[#116](https://github.com/bwsw/cloudstack-ui/issues/116)|to do|
 |8|User must have an opportunity to schedule repeating snapshots of the selected VM drive|High||[#49](https://github.com/bwsw/cloudstack-ui/issues/49)|to do|
 |9|System must support SAML authentication to login in Cloudstack through identity federations|||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
 |10|User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
