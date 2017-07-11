@@ -1,7 +1,14 @@
 ## [Release 1.0.5](https://github.com/bwsw/cloudstack-ui/milestone/6?closed=1)
 
+Features, Enhancements
 
-
+|#ticket|What was done|
+|---|---|
+|[#246](https://github.com/bwsw/cloudstack-ui/issues/246)|Warning message appears in case of VM start fail|
+|[#230](https://github.com/bwsw/cloudstack-ui/issues/230)|Reload icon for VM statistics pane in a sidebar was implemented|
+|[#197](https://github.com/bwsw/cloudstack-ui/issues/197)|A contrast circle around state bullet was added|
+|[#116](https://github.com/bwsw/cloudstack-ui/issues/116)|SSH keys (re)setting in VM detailed sidebar was implemented|
+|[#20](https://github.com/bwsw/cloudstack-ui/issues/20)|Parameters are configurable in json config|
 
 
 ---
