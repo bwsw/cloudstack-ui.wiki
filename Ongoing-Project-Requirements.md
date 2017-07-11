@@ -10,7 +10,7 @@
 |6|User must have an opportunity to regenerate API keys|High|Rel.1.0.4|[#192](https://github.com/bwsw/cloudstack-ui/issues/192)|done|
 |7|User must have an opportunity to (re)set SSH keys for VM|High|Rel.1.0.5|[#116](https://github.com/bwsw/cloudstack-ui/issues/116)|done|
 |8|User must have an opportunity to reload VM statistics in a sidebar pane|High|Rel.1.0.5|[#230](https://github.com/bwsw/cloudstack-ui/issues/230)|done|
-|8|User must have an opportunity to see all tags for VM and images (templates) in sidebars|High|Rel.1.0.5|[#216](https://github.com/bwsw/cloudstack-ui/issues/216)|to do|
+|8|User must have an opportunity to see all tags for VM and images (templates) in sidebars|High||[#216](https://github.com/bwsw/cloudstack-ui/issues/216)|to do|
 ||User must have an opportunity to schedule repeating snapshots of the selected VM drive|High||[#49](https://github.com/bwsw/cloudstack-ui/issues/49)|to do|
 ||System must support SAML authentication to login in Cloudstack through identity federations|||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
 ||User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
