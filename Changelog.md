@@ -1,3 +1,10 @@
+## [Release 1.0.5](https://github.com/bwsw/cloudstack-ui/milestone/6?closed=1)
+
+
+
+
+
+---
 ## [Release 1.0.4](https://github.com/bwsw/cloudstack-ui/milestone/5?closed=1)
 
 Features, Enhancements
