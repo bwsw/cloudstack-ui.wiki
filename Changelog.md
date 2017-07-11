@@ -5,11 +5,20 @@ Features, Enhancements
 |#ticket|What was done|
 |---|---|
 |[#246](https://github.com/bwsw/cloudstack-ui/issues/246)|Warning message appears in case of VM start fail|
-|[#230](https://github.com/bwsw/cloudstack-ui/issues/230)|Reload icon for VM statistics pane in a sidebar was implemented|
-|[#197](https://github.com/bwsw/cloudstack-ui/issues/197)|A contrast circle around state bullet was added|
-|[#116](https://github.com/bwsw/cloudstack-ui/issues/116)|SSH keys (re)setting in VM detailed sidebar was implemented|
+|[#230](https://github.com/bwsw/cloudstack-ui/issues/230)|Reload icon for VM statistics pane in a sidebar is implemented|
+|[#197](https://github.com/bwsw/cloudstack-ui/issues/197)|A contrast circle around state bullet is added|
+|[#116](https://github.com/bwsw/cloudstack-ui/issues/116)|SSH keys (re)setting in VM detailed sidebar is implemented|
 |[#20](https://github.com/bwsw/cloudstack-ui/issues/20)|Parameters are configurable in json config|
 
+Bugs fixed
+
+|#ticket|What was done|
+|---|---|
+|[#254](https://github.com/bwsw/cloudstack-ui/issues/254)|Empty event list problem is fixed|
+|[#232](https://github.com/bwsw/cloudstack-ui/issues/232)|Incorrect Activity Log Date bug is fixed|
+|[#231](https://github.com/bwsw/cloudstack-ui/issues/231)|A tooltip is added for Regenerate keys action icon in Settings|
+|[#228](https://github.com/bwsw/cloudstack-ui/issues/228)|Configured logout timeout bug is fixed|
+|[#223](https://github.com/bwsw/cloudstack-ui/issues/223)|VM color picker bug is fixed|
 
 ---
 ## [Release 1.0.4](https://github.com/bwsw/cloudstack-ui/milestone/5?closed=1)
@@ -26,9 +35,6 @@ Features, Enhancements
 |[#214](https://github.com/bwsw/cloudstack-ui/issues/214)|Notification box is moved to the left if right sidebar is opened|
 |[#50](https://github.com/bwsw/cloudstack-ui/issues/50)|VM Group editing is upgraded|
 |[#168](https://github.com/bwsw/cloudstack-ui/issues/168)|VM color picker is expanded|
-
-
-
 
 
 Bugs fixed
