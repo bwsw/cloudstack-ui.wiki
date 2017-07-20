@@ -6,7 +6,9 @@ CloudStack-UI 1.0.6 is released july, 22, 2017. The release adds new functions a
 
 ![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
 
-- Reorganized VM details tabs. Previously we have used "keyword" based VM tabs
+- Reorganized VM details tabs. Previously we have used "keyword" based VM tabs, in this release we switched to icons. It helps us implementing more tabs with a compact and visually self-descriptive labels.
+
+![](https://box.bw-sw.com/f/3c7b97d367/?raw=1)
 
 
 
