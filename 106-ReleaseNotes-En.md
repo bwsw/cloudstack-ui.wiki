@@ -29,3 +29,10 @@ In the release VM tags and Template tags tabs are introduced. Unlike the native 
 ## Moving from MDL to Material2
 
 Since Angular Material 2 is mature now, includes better and more beautiful components we decided switching from MDL to Material2 which will be completed in several iterations.
+
+## Community Message
+
+Dear community member, we will be thankful if you 
+- try the project and provide us with a feedback;
+- share the information about the project and the release in social media;
+- mark the GitHub [repository](https://github.com/bwsw/cloudstack-ui) with star to support the project.
