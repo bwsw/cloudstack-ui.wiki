@@ -22,6 +22,10 @@ Resource usage bar allows switching between "used" and "free" presentations to h
 
 ![](https://box.bw-sw.com/f/25492f8eff/?raw=1)
 
+## Virtual Machines Tags
 
+In the release VM tags and Template tags tabs are introduced. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In the version tags tabs are implemented but in future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
 
+## Moving from MDL to Material2
 
+Since Angular Material 2 is mature now, includes better and more beautiful components we decided switching from MDL to Material2 which will be completed in several iterations.
