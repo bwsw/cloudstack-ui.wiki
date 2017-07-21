@@ -8,4 +8,12 @@ Supports Configuration Management DataBase (CMDB). CMDB is a special entity whic
 3. VM attributes (attributes specific to certain VM in the application)
 4. VM metrics (attributes specific to certain VM, but produced by VM and have volatile nature and historical values)
 
+All these attributes can be used in two ways:
+1. User Side to VM which allows transferring data to VM from the outer world
+2. VM to User Side which allows transferring data from VM to the outer world
+
+CMDB is served by separate cmdb server which is RESTful server connected to two storages:
+1. Attribute storage which permits fast search operations and fast access to the last value.
+2. TSDB which permits fast put and get operations for metrics.
+
 
