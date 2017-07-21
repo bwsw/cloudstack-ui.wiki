@@ -8,7 +8,7 @@ Developers have spent more than a week doing the refactoring the old code which 
 
 ![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
 
-## New VM tabs
+## Renewed VM tabs
 
 Reorganized VM details tabs. Previously tabs were "keyword" labeled, in this release they were changed to icons. It helps  implementing more tabs with a compact and visually self-descriptive labels.
 
