@@ -28,19 +28,19 @@ CloudStack-UI 1.0.6 выпущен 22 июля 2017 г. Релиз добавл�
 
 ## Переход с MDL на Material2
 
-Since Angular Material 2 is mature now, includes better and more beautiful components we decided switching from MDL to Material2 which will be completed in several iterations.
+В данном релизе мы начали перевод стилевых компонентов интерфейса на каркас Material 2, который достиг необходимого уровня зрелости и содержит более качественный набор компонентов относительно MDL. Кроме того, за время MDL мы обнаружил в данном каркасе значительное количество недостатков, что привело, в конечном итоге, к данному решению. Переход [займет](https://github.com/bwsw/cloudstack-ui/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20MDL%20Material2) несколько итераций.
 
-# Release 1.0.7 Expectations
+# План изменений в релизе 1.0.7
 
-Release 1.0.7 is expected to be released on August, 7th, 2017. The release is expected to include a new functionality. It is listed as follows:
-- Templates to VM tags copy support (client-side);
-- Web-SSH plugin, which enables SSH connection facility to VMs without desktop client installed;
-- Pulse plugin, which enables displaying of CPU/RAM/IO/NET metrics per VM.
+Релиз 1.0.7 ожидается 7 августа 2017. В рамках релиза запланирована следующая новая функциональность:
+- Копирование тэгов из шаблонов в виртуальную машины (на стороне фронтенда);
+- Плагин Web-SSH, позволяющий осуществлять доступ к виртуальным машинам посредством браузерного клиента SSH;
+- Плагин Pulse, позволяющий отображать статистику CPU/RAM/IO/NET виртуальной машины. 
 
-# Community Message
+# Обращение к сообществу
 
-Dear community member, we will be thankful if you 
-- try the project and provide us with a feedback;
-- share the information about the project and the release in social media;
-- mark the GitHub [repository](https://github.com/bwsw/cloudstack-ui) with star to support the project;
-- enter LinkeIn Group.
+Уважаемый участник сообщества, мы будем благодарны если Вы:
+- попробуете проект и дадите нам обратную связь;
+- поделитесь информацией о проекте и релизе в социальных сетях;
+- поставите звезду [репозиторию](https://github.com/bwsw/cloudstack-ui) GitHub в знак поддержки проекта;
+- вступите в [группу](https://www.linkedin.com/groups/13540203) в сети LinkedIn.
