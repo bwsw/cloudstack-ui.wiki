@@ -1,6 +1,6 @@
 # Release 1.0.6 Overview
 
-CloudStack-UI 1.0.6 is released on July, 22, 2017. The release adds new functions and fixes several bugs. It also includes deep refactoring of VM creation and display component. This release notes document covers main improvements delivered by the release.
+CloudStack-UI 1.0.6 is released on July, 22, 2017. The release adds new functions and fixes several bugs. It also includes deep refactoring of VM creation and display component. This release notes document covers main improvements delivered with the release.
 
 ## Refactoring 
 
