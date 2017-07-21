@@ -1,10 +1,10 @@
 # Release 1.0.6 Overview
 
-CloudStack-UI 1.0.6 is released july, 22, 2017. The release adds new functions and fixes several bugs. It also includes deep refactoring for VM creation and display component. This release notes document covers main improvements of the release.
+CloudStack-UI 1.0.6 is released on July, 22, 2017. The release adds new functions and fixes several bugs. It also includes deep refactoring of VM creation and display component. This release notes document covers main improvements delivered by the release.
 
 ## Refactoring 
 
-Developers have spent more than a week doing the refactoring the old code which was written without proper design on early project phase. Right now that component has been reimplemented from scratch. It helped to introduce new VM filtering and groupping interface. The refactoring also was vital because the team is planning implementing additional display mode for all items. Currently the UI supports "cards" view which is great for an user who has several VMs but another user with lots of VMs would like to have list view similar to native ACS interface. So in next releases list view will be introduced for VMs and other objects.
+Developers have spent more than a week refactoring the old code which was written without proper design on early project phase. Right now this component has been reimplemented from scratch. It helped to introduce new VM filtering and grouping interface. Also, the refactoring was vital because the team is planning to implement additional display mode for all items. Currently the UI supports "cards" view which is great when user has just several VMs, but for a user with lots of VMs list view similar to native ACS interface might be preferable. So in the next releases list view will be introduced for VMs and other objects.
 
 ![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
 
