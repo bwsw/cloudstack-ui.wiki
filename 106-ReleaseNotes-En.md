@@ -30,16 +30,18 @@ In the release VM tags and Template tags tabs are introduced. Unlike the native 
 
 Since Angular Material 2 is mature now, includes better and more beautiful components we decided switching from MDL to Material2 which will be [completed](https://github.com/bwsw/cloudstack-ui/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20MDL%20Material2) in several iterations.
 
-## Community Message
-
-Dear community member, we will be thankful if you 
-- try the project and provide us with a feedback;
-- share the information about the project and the release in social media;
-- mark the GitHub [repository](https://github.com/bwsw/cloudstack-ui) with star to support the project.
-
 # Release 1.0.7 Expectations
 
 Release 1.0.7 is expected to be released on August, 7th, 2017. The release is expected to include a new functionality. It is listed as follows:
 - Templates to VM tags copy support (client-side);
 - Web-SSH plugin, which enables SSH connection facility to VMs without desktop client installed;
 - Pulse plugin, which enables displaying of CPU/RAM/IO/NET metrics per VM.
+
+
+# Community Message
+
+Dear community member, we will be thankful if you 
+- try the project and provide us with a feedback;
+- share the information about the project and the release in social media;
+- mark the GitHub [repository](https://github.com/bwsw/cloudstack-ui) with star to support the project;
+- join LinkedIn [group](https://www.linkedin.com/groups/13540203).
