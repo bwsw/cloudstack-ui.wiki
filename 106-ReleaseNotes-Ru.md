@@ -14,7 +14,7 @@ CloudStack-UI 1.0.6 выпущен 22 июля 2017 г. Релиз добавл�
 
 ![](https://box.bw-sw.com/f/3c7b97d367/?raw=1)
 
-NIC and SG details and configuration are moved to a separate tab which will help implementing additional network operations for advanced CS zones.
+Настройки сети и брэндмуэра были перенесены на отдельную вкладку, что позволит в будущем реализовать дополнительные возможности работы с сетью для продвинутых зон ACS.
 
 ## Improved Resource Usage Bar
 
