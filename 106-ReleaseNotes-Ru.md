@@ -22,11 +22,11 @@ CloudStack-UI 1.0.6 выпущен 22 июля 2017 г. Релиз добавл�
 
 ![](https://box.bw-sw.com/f/25492f8eff/?raw=1)
 
-## Virtual Machines and Templates Tags
+## Тэги виртуальных машин и шаблонов
 
-In the release VM tags and Template tags tabs are introduced. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In the version tags tabs are implemented but in future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
+В текущем релизе представлены вкладки управления тэгами для виртуальных машин. В отличие от стандартного интерфейса ACS в интерфейсе CloudStack-UI тэги используются широко для предоставления лучших возможностей UX. В данной версии тэги доступны для редактирования и просмотра, но не имеют расширенной семантической нагрузки. В будущих версиях планируется более широкое использование тэгов для реализации функциональности плагинов.
 
-## Moving from MDL to Material2
+## Переход с MDL на Material2
 
 Since Angular Material 2 is mature now, includes better and more beautiful components we decided switching from MDL to Material2 which will be completed in several iterations.
 
