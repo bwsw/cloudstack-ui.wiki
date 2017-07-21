@@ -8,9 +8,9 @@ CloudStack-UI 1.0.6 выпущен 22 июля 2017 г. Релиз добавл�
 
 ![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
 
-## New VM tabs
+## Обновленные вкладки VM
 
-Reorganized VM details tabs. Previously tabs were "keyword" labeled, in this release they were changed to icons. It helps  implementing more tabs with a compact and visually self-descriptive labels.
+В данном релизе вкладки VM были реорганизованы. Ранее для вкладок использовались текстовые метки, в данном релизе они были заменены на пиктограммы. Это помогло добиться большей компактности и добавить пространство для будущего расширения интерфейса новыми вкладками.
 
 ![](https://box.bw-sw.com/f/3c7b97d367/?raw=1)
 
