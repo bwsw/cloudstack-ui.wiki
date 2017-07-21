@@ -7,4 +7,4 @@
    * [Test Cases](https://github.com/bwsw/cloudstack-ui/wiki/Test-Cases)
 3. [Changelog](https://github.com/bwsw/cloudstack-ui/wiki/Changelog)
 4. Release Overviews
-   * [1.0.6EN](https://github.com/bwsw/cloudstack-ui/wiki/106-ReleaseNotes-En) | [1.0.6RU](https://github.com/bwsw/cloudstack-ui/wiki/106-ReleaseNotes-En)
+   * [1.0.6EN](https://github.com/bwsw/cloudstack-ui/wiki/106-ReleaseNotes-En) | [1.0.6RU](https://github.com/bwsw/cloudstack-ui/wiki/106-ReleaseNotes-Ru)
