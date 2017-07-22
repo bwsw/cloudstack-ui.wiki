@@ -30,8 +30,16 @@ The attributemust be copied as follows:
 
 The plugin should support next operations:
 
+```scala
+def createAccountAttribute(account, name, value, isVmChangeable): Boolean
 ```
-def createAccountAttribute(name, value, isVmChangePermitted): Boolean
+creates an attribute in Account scope, fileds are
+- account - account uuid where to create the attribute, it's checked against cloudstack
+- name - attribute name (string up to 255 chars)
+- value - attribute value (arbitrary string)
+- isVmChangeable - either or not VM can change it thru VM API
+
+```
 def createApplicationAttribute(name, value, isVmChangePermitted): Boolean
 def createVMAttribute(name, value, isVmChangePermitted): Boolean
 
