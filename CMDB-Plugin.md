@@ -37,7 +37,18 @@ creates an attribute in Account scope, fileds are
 - account - account uuid where to create the attribute, it's checked against cloudstack
 - name - attribute name (string up to 255 chars)
 - value - attribute value (arbitrary string)
-- isVmChangeable - either or not VM can change it thru VM API
+- isVmChangeable - either or not VM should change it thru VM API
+
+```scala
+def createApplicationAttribute(account, application, name, value, isVmChangeable): Boolean
+```
+creates an attribute in Application scope, fileds are
+- account - account uuid where to create the attribute, it's checked against cloudstack
+- application - application uuid where to create the attribute, it's checked against account-application
+- name - attribute name (string up to 255 chars)
+- value - attribute value (arbitrary string)
+- isVmChangeable - either or not VM should change it thru VM API
+
 
 ```
 def createApplicationAttribute(name, value, isVmChangePermitted): Boolean
