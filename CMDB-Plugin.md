@@ -27,3 +27,14 @@ The attributes must be derived (not copied) as follows:
 
 The attributemust be copied as follows:
 ```Template -> VM```
+
+The plugin should support next operations:
+
+```
+def createAccountAttribute(name, value, isVmChangePermitted): Boolean
+def createApplicationAttribute(name, value, isVmChangePermitted): Boolean
+def createVMAttribute(name, value, isVmChangePermitted): Boolean
+
+def createTemplateAttribute(name, value): Boolean (always true)
+def setTemplateAttribute(name, value): Boolean (always true)
+```
