@@ -16,7 +16,14 @@ CMDB is served by separate cmdb server which is RESTful server connected to two 
 1. Attribute storage which permits fast search operations and fast access to the last value.
 2. TSDB which permits fast put and get operations for metrics.
 
-There are tree objects defined for all set of attributes:
+There are four objects defined for all set of attributes:
 1. Account (UUID)
 2. Application (name)
 3. VM (UUID)
+4. Template (UUID)
+
+The attributes must be derived (not copied) as follows:
+```Account <- Application <- VM```
+
+The attributemust be copied as follows:
+```Template -> VM```
