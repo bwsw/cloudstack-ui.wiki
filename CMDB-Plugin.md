@@ -30,6 +30,16 @@ The attributemust be copied as follows:
 
 The plugin should support next operations:
 
+Account:
+1. createAccount(account)
+2. deleteAccount(account) - deletes all including account entities
+
+Application:
+1. createApplication(account, application)
+2. deleteApplication(account, application)
+
+Template:
+
 ```scala
 def createAccountAttribute(account, name, value, isVmChangeable): Boolean
 ```
@@ -38,6 +48,23 @@ creates an attribute in Account scope, fileds are
 - name - attribute name (string up to 255 chars)
 - value - attribute value (arbitrary string)
 - isVmChangeable - either or not VM should change it thru VM API
+
+```scala
+def createApplication(account, name, description): Boolean
+```
+Creates application for the account. Fields are:
+- account 
+- name - a name of an application to create (32)
+- description - optional description (255)
+
+```scala
+def deleteApplication(account, name): Boolean
+```
+Creates application for the account. Fields are:
+- account 
+- name - a name of an application to create (32)
+- description - optional description (255)
+
 
 ```scala
 def createApplicationAttribute(account, application, name, value, isVmChangeable): Boolean
