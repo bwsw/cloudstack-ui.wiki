@@ -24,7 +24,7 @@ Resource usage bar allows switching between "used" and "free" presentations to h
 
 ## Virtual Machines and Templates Tags
 
-The release introduces VM tags and Template tags tabs. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In the current version tags tabs are implemented but in future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
+The release introduces VM tags and Template tags tabs. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In the future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
 
 ## Moving from MDL to Material2
 
