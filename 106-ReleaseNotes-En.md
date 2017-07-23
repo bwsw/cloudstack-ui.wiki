@@ -10,7 +10,7 @@ Developers have spent more than a week refactoring the old code which was writte
 
 ## Renewed VM tabs
 
-Reorganized VM details tabs. Previously tabs were "keyword" labeled, in this release they were changed to icons. It helps  implementing more tabs with a compact and visually self-descriptive labels.
+Reorganized VM details tabs. Previously tabs were "keyword" labeled, in this release they were changed to icons. It helps  to implement more tabs with a compact and visually self-descriptive labels.
 
 ![](https://box.bw-sw.com/f/3c7b97d367/?raw=1)
 
@@ -24,7 +24,7 @@ Resource usage bar allows switching between "used" and "free" presentations to h
 
 ## Virtual Machines and Templates Tags
 
-In the release VM tags and Template tags tabs are introduced. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In the version tags tabs are implemented but in future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
+The release introduces VM tags and Template tags tabs. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In the current version tags tabs are implemented but in future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
 
 ## Moving from MDL to Material2
 
@@ -32,11 +32,10 @@ Since Angular Material 2 is mature now, includes better and more beautiful compo
 
 # Release 1.0.7 Expectations
 
-Release 1.0.7 is expected to be released on August, 7th, 2017. The release is expected to include a new functionality. It is listed as follows:
+Version 1.0.7 is planned to be released on August, 7th, 2017. The release is expected to include new functionality as follows:
 - Templates to VM tags copy support (client-side);
 - Web-SSH plugin, which enables SSH connection facility to VMs without desktop client installed;
 - Pulse plugin, which enables displaying of CPU/RAM/IO/NET metrics per VM.
-
 
 # Community Message
 
