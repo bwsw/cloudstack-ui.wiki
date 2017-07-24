@@ -7,7 +7,7 @@ Most important introductions of this release are new VM filtering and grouping i
 
 Another far-reaching point of the release is our decision to move from MDL to Material2 with which we expect to deliver even more of the nice features.
 
-Extended summary of release features and improvements is provided below.
+Extended summary of the released features and improvements is provided below.
 
 ## Refactoring 
 
