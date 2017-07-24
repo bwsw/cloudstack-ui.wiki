@@ -38,7 +38,7 @@ Prepared Docker image is available at Dockerhub (https://hub.docker.com/r/bwsw/c
 
 You can pull it with: 
 ```bash
-# docker pull bwsw/cloudstack-ui:1.0.5
+# docker pull bwsw/cloudstack-ui:1.0.6
 ```
 The project changelog is here: https://github.com/bwsw/cloudstack-ui/wiki/Changelog
 
