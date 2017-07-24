@@ -2,8 +2,11 @@
 
 On July 25, 2017 we released Cloudstack-UI 1.0.6. 
 During the past sprint project team concentrated on extensive code refactoring, which lead to several bug-fixes and also allowed us to include useful new functions in the release.
+
 Most important introductions of this release are new VM filtering and grouping interface, improved representation of resource usage bar and tabs for VM and Template tags.
+
 Another far-reaching point of the release is our decision to move from MDL to Material2 with which we expect to deliver even more of the nice features.
+
 Extended summary of release features and improvements is provided below.
 
 ## Refactoring 
