@@ -33,12 +33,15 @@ Since Angular Material 2 is mature now, includes better and more beautiful compo
 # Deployment Instructions
 
 The release can be found at GitHub releases (https://github.com/bwsw/cloudstack-ui/releases/tag/1.0.6)
+
 Prepared Docker image is available at Dockerhub (https://hub.docker.com/r/bwsw/cloudstack-ui/).
+
 You can pull it with: 
 ```bash
 # docker pull bwsw/cloudstack-ui:1.0.5
 ```
 The project changelog is here: https://github.com/bwsw/cloudstack-ui/wiki/Changelog
+
 Deployment guide and project info can be found at GitHub pages: https://bwsw.github.io/cloudstack-ui/
 
 # Release 1.0.7 Expectations
