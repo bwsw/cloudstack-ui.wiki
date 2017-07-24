@@ -30,6 +30,17 @@ The release introduces VM tags and Template tags tabs. Unlike the native ACS int
 
 Since Angular Material 2 is mature now, includes better and more beautiful components we decided switching from MDL to Material2 which will be [completed](https://github.com/bwsw/cloudstack-ui/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20MDL%20Material2) in several iterations.
 
+# Deployment Instructions
+
+The release can be found at GitHub releases (https://github.com/bwsw/cloudstack-ui/releases/tag/1.0.6)
+Prepared Docker image is available at Dockerhub (https://hub.docker.com/r/bwsw/cloudstack-ui/).
+You can pull it with: 
+```bash
+# docker pull bwsw/cloudstack-ui:1.0.5
+```
+The project changelog is here: https://github.com/bwsw/cloudstack-ui/wiki/Changelog
+Deployment guide and project info can be found at GitHub pages: https://bwsw.github.io/cloudstack-ui/
+
 # Release 1.0.7 Expectations
 
 Version 1.0.7 is planned to be released on August, 7th, 2017. The release is expected to include new functionality as follows:
