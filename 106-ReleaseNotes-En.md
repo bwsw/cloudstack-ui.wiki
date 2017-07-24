@@ -1,4 +1,4 @@
-# Release 1.0.6 overview
+# Release 1.0.6 Overview
 
 CloudStack-UI 1.0.6 is released on July, 25, 2017. The release adds new functions and fixes several bugs. It also includes deep refactoring of VM creation and display component. This release notes document covers main improvements delivered with the release.
 
@@ -10,15 +10,15 @@ Developers have spent more than a week refactoring the old code which was writte
 
 ## Elements grouping component
 
-A new component was created, which allows presenting in this release a new interface for VM filtering and grouping. In addition, this component will help to create a new way of VM list displaying - it will be possible to switch between views and a new form will be added - a table format similar to the one offered by the standard ACS interface.
+A new component was created, which allows presenting a new interface for VM filtering and grouping in this release. In addition, this component will help to create a new way of VMs displaying - it will be possible to switch between views and a new form will be added - a table format similar to the one offered by the standard ACS interface.
 
 ## Renewed VM tabs
 
-Reorganized VM details tabs. Previously tabs were "keyword" labeled, in this release they were changed to icons. It helps  to implement more tabs with a compact and visually self-descriptive labels.
+Reorganized VM details tabs. Previously tabs were "keyword" labeled, in this release they were changed to icons. It helps to implement more tabs with compact and visually self-descriptive labels.
 
 ![](https://box.bw-sw.com/f/3c7b97d367/?raw=1)
 
-NIC and SG details and configuration are moved to a separate tab which will help implementing additional network operations for advanced CS zones.
+NIC and SG details and configuration are moved to a separate tab which will help to implement additional network operations for advanced CS zones. 
 
 ## Improved Resource Usage Bar
 
