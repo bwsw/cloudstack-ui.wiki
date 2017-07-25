@@ -11,7 +11,7 @@ An extended summary of the released features and improvements is provided below.
 
 ## Refactoring 
 
-Developers have spent more than a week on refactoring the old code which was written without proper design on early project phase. It has been reimplemented from scratch. 
+Developers have spent more than a week on refactoring the old code of VM creation which was written without proper design on early project phase. It has been reimplemented from scratch. 
 
 ## New interface for VM filtering and grouping 
 
