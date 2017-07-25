@@ -13,11 +13,11 @@ An extended summary of the released features and improvements is provided below.
 
 Developers have spent more than a week on refactoring the old code which was written without proper design on early project phase. It has been reimplemented from scratch. 
 
-![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
-
-## Elements grouping component
+## New interface for VM filtering and grouping 
 
 A new component was created, which allows presenting a new interface for VM filtering and grouping in this release. In addition, this component will help to create a new way of VMs displaying - it will be possible to switch between views and a new form will be added - a table format similar to the one offered by the standard ACS interface.
+
+![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
 
 ## Renewed VM tabs
 
