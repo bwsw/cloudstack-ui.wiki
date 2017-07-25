@@ -37,6 +37,8 @@ Resource usage bar allows switching between "used" and "free" presentations to h
 
 The release introduces VM tags and Template tags tabs. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
 
+![](https://box.bw-sw.com/f/3020cc58b5/?raw=1)
+
 ## Time format choice
 
 Users have the possibility to choose a time format (AM / PM <-> 24h), which is not represented in the native ACS interface. This functionality allows users to use the system in a convenient time mode in different locations.
