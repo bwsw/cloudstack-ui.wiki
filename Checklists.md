@@ -1,4 +1,4 @@
-##Checklist Release 1.0.2
+## Checklist Release 1.0.2
 
 |ID|TС ID/ #ticket|Description|Test result Chrome|Test result Mozilla Firefox|Test result Safari|
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 |14|[enh#140](https://github.com/bwsw/cloudstack-ui/issues/140)|No message when password has been changed |passed|passed||
 
 ---
-##Checklist Release 1.0.1
+## Checklist Release 1.0.1
 
 |ID|TС ID/ #ticket|Description|Test result Chrome|Test result Mozilla Firefox|Test result Safari|
 |---|---|---|---|---|---|
