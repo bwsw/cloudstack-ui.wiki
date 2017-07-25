@@ -1,3 +1,22 @@
+## [Release 1.0.6](https://github.com/bwsw/cloudstack-ui/milestone/7?closed=1)
+
+Features, Enhancements
+
+|#ticket|What was done|
+|---|---|
+|[#226](https://github.com/bwsw/cloudstack-ui/issues/226)|Network tab is implemented in VM details sidebar|
+|[#12](https://github.com/bwsw/cloudstack-ui/issues/12)|Time format choice is added to settings|
+|[#216](https://github.com/bwsw/cloudstack-ui/issues/216)|Tags tab for VM and templates (Images) is implemented|
+|[#11](https://github.com/bwsw/cloudstack-ui/issues/11)|Resource usage bar is upgraded (free & used resources|
+|[#9](https://github.com/bwsw/cloudstack-ui/issues/9)|Grouping VM by colors is upgraded|
+|[#242](https://github.com/bwsw/cloudstack-ui/issues/242)|"No SSH key" option is added to SSH key selector in VM creation dialog|
+|[#242](https://github.com/bwsw/cloudstack-ui/issues/242)|"No SSH key" option is added to SSH key selector in VM creation dialog|
+
+
+
+
+
+---
 ## [Release 1.0.5](https://github.com/bwsw/cloudstack-ui/milestone/6?closed=1)
 
 Features, Enhancements
