@@ -15,6 +15,13 @@ Features, Enhancements
 |[#199](https://github.com/bwsw/cloudstack-ui/issues/199)|Elements grouping component is implemented|
 |[#267](https://github.com/bwsw/cloudstack-ui/issues/267)|Migration to Angular Material (mdl-select => md-select)|
 |[#268](https://github.com/bwsw/cloudstack-ui/issues/268)|Migration to Angular Material (mdl-tooltip => mdTooltip)|
+|[#206](https://github.com/bwsw/cloudstack-ui/issues/206)|CONTRIBUTING.md guidelines document is created|
+
+Bugs fixed
+
+|#ticket|What was done|
+|---|---|
+|[#233](https://github.com/bwsw/cloudstack-ui/issues/233)|Affinity group change: "VM stop" message bug is fixed|
 
 ---
 ## [Release 1.0.5](https://github.com/bwsw/cloudstack-ui/milestone/6?closed=1)
