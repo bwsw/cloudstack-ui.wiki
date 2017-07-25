@@ -1,17 +1,17 @@
 # Release 1.0.6 Overview
 
 On July 25, 2017 we released Cloudstack-UI 1.0.6. 
-During the past sprint project team concentrated on extensive code refactoring, which lead to several bug-fixes and also allowed us to include useful new functions in the release.
+During the past sprint, project team concentrated on extensive code refactoring, which led to several bug-fixes and also allowed us to include new functions in the release.
 
-Most important introductions of this release are new VM filtering and grouping interface, improved representation of resource usage bar and tabs for VM and Template tags.
+Most important introductions of this release are new VM filtering and grouping interface, improved representation of resource usage bar, tabs for VM and Template tags and the time format choice.
 
-Another far-reaching point of the release is our decision to move from MDL to Material2 with which we expect to deliver even more of the nice features.
+Another far-reaching point of the release is our decision to migrate from MDL to Material2 with which we expect to deliver even more of the nice features.
 
-Extended summary of the released features and improvements is provided below.
+An extended summary of the released features and improvements is provided below.
 
 ## Refactoring 
 
-Developers have spent more than a week refactoring the old code which was written without proper design on early project phase. It has been reimplemented from scratch. 
+Developers have spent more than a week on refactoring the old code which was written without proper design on early project phase. It has been reimplemented from scratch. 
 
 ![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
 
@@ -25,7 +25,7 @@ Reorganized VM details tabs. Previously tabs were "keyword" labeled, in this rel
 
 ![](https://box.bw-sw.com/f/3c7b97d367/?raw=1)
 
-NIC and SG details and configuration are moved to a separate tab which will help to implement additional network operations for advanced CS zones. 
+NIC and SG details and configuration are moved to a separate tab "Network" which will help to implement additional network operations for advanced CS zones. 
 
 ## Improved Resource Usage Bar
 
@@ -35,7 +35,11 @@ Resource usage bar allows switching between "used" and "free" presentations to h
 
 ## Virtual Machines and Templates Tags
 
-The release introduces VM tags and Template tags tabs. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In the future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
+The release introduces VM tags and Template tags tabs. Unlike the native ACS interface which doesn't use tags, CloudStack-UI uses tags very extensively to provide additional UX capabilities. In future versions tags will interact with UI plugins to provide additional capabilities like clientless SSH access.
+
+## Time format choice
+
+Users have the possibility to choose a time format (AM / PM <-> 24h), which is not represented in the native ACS interface. This functionality allows users to use the system in a convenient time mode in different locations.
 
 ## Moving from MDL to Material2
 
