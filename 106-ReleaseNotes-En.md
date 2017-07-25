@@ -11,7 +11,7 @@ Extended summary of the released features and improvements is provided below.
 
 ## Refactoring 
 
-Developers have spent more than a week refactoring the old code which was written without proper design on early project phase. Right now this component has been reimplemented from scratch. 
+Developers have spent more than a week refactoring the old code which was written without proper design on early project phase. It has been reimplemented from scratch. 
 
 ![](https://box.bw-sw.com/f/d98380d1ed/?raw=1)
 
