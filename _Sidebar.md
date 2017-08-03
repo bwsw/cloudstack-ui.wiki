@@ -7,3 +7,5 @@
    * [1.0.6EN](https://github.com/bwsw/cloudstack-ui/wiki/106-ReleaseNotes-En) | [1.0.6RU](https://github.com/bwsw/cloudstack-ui/wiki/106-ReleaseNotes-Ru)
    * [1.0.7EN](https://github.com/bwsw/cloudstack-ui/wiki/107-ReleaseNotes-En) | [1.0.7RU](https://github.com/bwsw/cloudstack-ui/wiki/107-ReleaseNotes-Ru)
 5. [Plugins](https://github.com/bwsw/cloudstack-ui/wiki/Plugins)
+   * [Pulse Plugin](/bwsw/cloudstack-ui/wiki/Pulse-Plugin-Deployment)
+   * [WebShell Plugin](/bwsw/cloudstack-ui/wiki/WebShell-Plugin-Deployment)
