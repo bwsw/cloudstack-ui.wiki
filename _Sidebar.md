@@ -9,3 +9,5 @@
 5. [Plugins](https://github.com/bwsw/cloudstack-ui/wiki/Plugins)
    * [Pulse Plugin](/bwsw/cloudstack-ui/wiki/Pulse-Plugin-Deployment)
    * [WebShell Plugin](/bwsw/cloudstack-ui/wiki/WebShell-Plugin-Deployment)
+6. [Glossary](https://github.com/bwsw/cloudstack-ui/wiki/Glossary)
+   * [Tags](/bwsw/cloudstack-ui/wiki/Tags)
