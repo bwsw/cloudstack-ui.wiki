@@ -14,7 +14,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.primary-color   | mdl color name  | Primary color of user interface   |
 | csui.user.session-timeout   | number  | Period of inactivity in minutes after which logout will happen  |
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   |
-| csui.vm.color   | hexcolor;hexcolor (e.g."#000000;#FFFFFF")   | Color of a virtual machine. First part is card color, second part is text color   |
+| csui.vm.color   | hexcolor;hexcolor  | Color of a virtual machine. First part is card color, second part is text color (e.g. "#000000;#FFFFFF")   |
 | csui.vm.description   | text  | Virtual machine description   |
 | csui.vm.group   | text  | Virtual machine group. Replaces native instance groups  |
 | csui.volume.description   | text  | Volume description  |
