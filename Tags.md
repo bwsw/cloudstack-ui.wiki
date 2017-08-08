@@ -2,7 +2,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 
 | Tag   | Values  | Description   |
 |-------------------------------- |-------------------------------------------  |-------------------------------------------------------------------------------------------------------------------------------------------  |
-| csui.security-group.status  | "removed"   | Security groups with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  |
+| status  | "removed"   | Entities with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  |
 | csui.snapshot.description   | text  | Snapshot description  |
 | csui.template.download-url  | url   | Download URL of a template  |
 | csui.user.accent-color  | mdl color name  | Accent color of user interface  |
@@ -10,7 +10,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.ask-to-create-volume  | "true" or "false"   | Whether to ask if a user wants to create a new volume if there aren't any   |
 | csui.user.first-day-of-week   | "0" or "1"  | First day of week. "0" - Sunday, "1" - Monday   |
 | csui.user.lang  | "en" or "ru"  | Interface language  |
-| csui.user.number-of-vms   | number  | Number of virtual machines. Does not strictly correspond to the actual number and is used to auto-fill the name of a new virtual machine    |
+| csui.user.last-vm-id   | number  | Id of the last virtual machine. Used to auto-fill the name of a new virtual machine    |
 | csui.user.primary-color   | mdl color name  | Primary color of user interface   |
 | csui.user.session-timeout   | number  | Period of inactivity in minutes after which logout will happen  |
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   |
