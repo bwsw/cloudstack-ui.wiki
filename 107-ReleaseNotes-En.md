@@ -55,9 +55,9 @@ You can pull it with:
 ```bash
 # docker pull bwsw / cloudstack-ui: 1.0.7
 ```
-The project changelog is here: ![]https://github.com/bwsw/cloudstack-ui/wiki/Changelog 
+The project changelog is here:![]https://github.com/bwsw/cloudstack-ui/wiki/Changelog 
 
-Deployment guide and project info can be found at GitHub pages: ![]https://bwsw.github.io/cloudstack-ui/ 
+Deployment guide and project info can be found at GitHub pages:![]https://bwsw.github.io/cloudstack-ui/ 
 
 # Release 1.0.8 expectations
 
