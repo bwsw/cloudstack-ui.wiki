@@ -47,9 +47,9 @@ Plugin deployment and configuration Instructions can be found on the plug-in pag
 
 ## Deployment Instructions
 
-The release can be found at GitHub releases ![](https://github.com/bwsw/cloudstack-ui/releases/tag/1.0.7) 
+The release can be found at GitHub releases: (https://github.com/bwsw/cloudstack-ui/releases/tag/1.0.7) 
 
-Prepared Docker image is available at Dockerhub ![](https://hub.docker.com/r/bwsw/cloudstack-ui/) 
+Prepared Docker image is available at Dockerhub: (https://hub.docker.com/r/bwsw/cloudstack-ui/) 
 
 You can pull it with:
 ```bash
