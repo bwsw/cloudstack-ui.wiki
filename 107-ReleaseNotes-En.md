@@ -26,10 +26,10 @@ Access to the virtual machine in out-of-band mode, which allows to perform a num
 
 WebShell plugin solves these problems:
 
-Provides high interactivity, which is especially useful when working with information that contains large amounts of text;
-Allows copying and pasting text from the workstation;
-Enables configuration of the session completion timeout, thereby improving the security of the system;
-Doesn’t provide an access to the VM in out-of-band mode;
+- Provides high interactivity, which is especially useful when working with information that contains large amounts of text;
+- Allows copying and pasting text from the workstation;
+- Enables configuration of the session completion timeout, thereby improving the security of the system;
+- Doesn’t provide an access to the VM in out-of-band mode;
 
 In future releases this plug-in will be extended with additional features such as integration with the VM access key store and dashboard for efficient work with many open SSH sessions.
 
