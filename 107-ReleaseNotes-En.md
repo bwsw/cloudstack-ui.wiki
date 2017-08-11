@@ -43,9 +43,9 @@ Pulse allows users of Apache CloudStack to monitor current and previous operatio
 
 We consider this plugin very important for the CloudStack ecosystem as currently there is  no built-in functionality to track VM operational states, although it is vital for system administrators to successfully operate virtual servers.
 
-Plugin deployment and configuration Instructions can be found on the plug-in page.
-
 ![](https://box.bw-sw.com/f/7df0c340d2/?raw=1)
+
+Plugin deployment and configuration Instructions can be found on the plug-in page.
 
 ## Deployment Instructions
 
