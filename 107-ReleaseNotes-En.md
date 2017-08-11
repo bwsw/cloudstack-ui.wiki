@@ -19,10 +19,10 @@ WebShell is a CloudStack-UI extension designed to perform a clientless SSH conne
 
 The need for this extension is determined by the shortcomings of the NoVNC interface, that obstructs its usage for everyday administrative purposes:
 
-Low interactivity and slow throughput of the terminal interface;
-Lack of possibility to copy/paste text from the user's local machine;
-Missing feature to complete the session by timeout;
-Access to the virtual machine in out-of-band mode, which allows to perform a number of insecure operations.
+- Low interactivity and slow throughput of the terminal interface;
+- Lack of possibility to copy/paste text from the user's local machine;
+- Missing feature to complete the session by timeout;
+- Access to the virtual machine in out-of-band mode, which allows to perform a number of insecure operations.
 
 WebShell plugin solves these problems:
 
