@@ -1,6 +1,8 @@
 # How to Deploy and Configure Pulse Plugin
 
-Please make sure that you have [cs-pulse-server](https://github.com/bwsw/cs-pulse-server) to be able to work with Pulse Plugin
+> Pulse Plugin works only for KVM hypervisor right now.
+
+Please make sure that you have [cs-pulse-server](https://github.com/bwsw/cs-pulse-server) and [cs-pulse-sensor](https://github.com/bwsw/cs-pulse-sensor) to be able to work with Pulse Plugin.
 
 To enable Pulse Plugin you need:
 1. Configure Plugin in `config.json`
