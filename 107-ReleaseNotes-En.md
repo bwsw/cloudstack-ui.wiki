@@ -45,6 +45,8 @@ We consider this plugin very important for the CloudStack ecosystem as currently
 
 Plugin deployment and configuration Instructions can be found on the plug-in page.
 
+![](https://box.bw-sw.com/f/7df0c340d2/?raw=1)
+
 ## Deployment Instructions
 
 The release can be found at GitHub releases: https://github.com/bwsw/cloudstack-ui/releases/tag/1.0.7
