@@ -14,7 +14,11 @@
 |9|User must have an opportunity to chose a time format in Settings|High|Rel.1.0.6|[#12](https://github.com/bwsw/cloudstack-ui/issues/12)|done|
 |10|User must have an opportunity to see network-related stuff in the separate tab in VM details sidebar|High|Rel.1.0.6|[#226](https://github.com/bwsw/cloudstack-ui/issues/226)|done|
 |11|User must have an opportunity to see free and used resources in a resource usage bar|High|Rel.1.0.6|[#11](https://github.com/bwsw/cloudstack-ui/issues/11)|done|
-||User must have an opportunity to schedule repeating snapshots of the selected VM drive|High||[#49](https://github.com/bwsw/cloudstack-ui/issues/49)|to do|
+|12|User must have an opportunity to schedule repeating snapshots of the selected VM drive|High|Rel.1.0.7|[#49](https://github.com/bwsw/cloudstack-ui/issues/49)|done|
+|13|User must have an opportunity to use the WEB SSH plugin|High|Rel.1.0.7|[#289](https://github.com/bwsw/cloudstack-ui/issues/289)|done|
+|14|User must have an opportunity to use the Pulse plugin|High|Rel.1.0.7|[#290](https://github.com/bwsw/cloudstack-ui/issues/290)|done|
+||User must have an opportunity to see both spare and attached drives in the section "Disks"|High|Rel.1.0.9|[#416](https://github.com/bwsw/cloudstack-ui/issues/416)|to do|
+||User must have an opportunity to use "Cross-zone" option in zone filter in the Images section|High|Rel.1.0.9|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
 ||System must support SAML authentication to login in Cloudstack through identity federations|||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
 ||User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
 ||Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|||[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
