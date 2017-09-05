@@ -1,4 +1,4 @@
 # Testing documentation
 
-1. [Checklist](/bwsw/cloudstack-ui/wiki/Pulse-Plugin-Deployment)
-2. [Test cases](/bwsw/cloudstack-ui/wiki/WebShell-Plugin-Deployment)
+1. [Checklists](/bwsw/cloudstack-ui/wiki/Checklists)
+2. [Test cases](/bwsw/cloudstack-ui/wiki/Test-Cases)
