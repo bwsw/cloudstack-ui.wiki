@@ -10,3 +10,4 @@
    * [WebShell Plugin](/bwsw/cloudstack-ui/wiki/WebShell-Plugin-Deployment)
 6. [Glossary](https://github.com/bwsw/cloudstack-ui/wiki/Glossary)
    * [Tags](/bwsw/cloudstack-ui/wiki/Tags)
+7. [CS UI version enumeration](https://github.com/bwsw/cloudstack-ui/wiki/CS-UI-version-enumeration)
