@@ -27,6 +27,10 @@
 |20|User must have an opportunity to manage shared Security groups|High|Rel.1.49.10|[#326](https://github.com/bwsw/cloudstack-ui/issues/326)|to do|
 |21|User must have an opportunity to group and filter templates by different characteristics|High|Rel.1.49.10|[#429](https://github.com/bwsw/cloudstack-ui/issues/429)|to do|
 |22|User must have an opportunity to filter disks by root and data|High|Rel.1.49.10|[#485](https://github.com/bwsw/cloudstack-ui/issues/485)|to do|
+|23|VNC console must be opened if VM has been created from ISO|High|Rel.1.49.10|[#433](https://github.com/bwsw/cloudstack-ui/issues/433)|to do|
+|24|A modal dialog with a password and a button to open a webshell/native NoVNC console must be opened if VM has been created from template with SSH auth mode|High|Rel.1.49.10|[#434](https://github.com/bwsw/cloudstack-ui/issues/434)|to do|
+|25|A modal dialog with a login, password and a link to the specified url must be opened if VM has been created from template with auth mode HTTP|High|Rel.1.49.10|[#435](https://github.com/bwsw/cloudstack-ui/issues/435)|to do|
+|26|User must have an opportunity to set service offering classes in config|High|Rel.1.49.10|[#498](https://github.com/bwsw/cloudstack-ui/issues/498)|to do|
 ||Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|High|Rel.1.49.10|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
 ||System must support SAML authentication to login in Cloudstack through identity federations|||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
 ||User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
