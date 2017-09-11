@@ -31,9 +31,19 @@
 |24|A modal dialog with a password and a button to open a webshell/native NoVNC console must be opened if VM has been created from template with SSH auth mode|High|Rel.1.49.10|[#434](https://github.com/bwsw/cloudstack-ui/issues/434)|to do|
 |25|A modal dialog with a login, password and a link to the specified url must be opened if VM has been created from template with auth mode HTTP|High|Rel.1.49.10|[#435](https://github.com/bwsw/cloudstack-ui/issues/435)|to do|
 |26|User must have an opportunity to set service offering classes in config|High|Rel.1.49.10|[#498](https://github.com/bwsw/cloudstack-ui/issues/498)|to do|
-||Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|High|Rel.1.49.10|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
-||System must support SAML authentication to login in Cloudstack through identity federations|||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
-||User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
+|27|Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|High|Rel.1.49.10|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
+
+||User must have an opportunity to see Disk offering details during VM creation|High||[#501](https://github.com/bwsw/cloudstack-ui/issues/501)|to do|
+||User must have an opportunity to see Service offering details during VM creation and in VM details sidebar|High||[#502](https://github.com/bwsw/cloudstack-ui/issues/502)|to do|
+||User must have an opportunity to see Zone details during VM creation|High||[#503](https://github.com/bwsw/cloudstack-ui/issues/503)|to do|
+||User must have an opportunity to set session timeout in Settings from config|High||[#500](https://github.com/bwsw/cloudstack-ui/issues/500)|to do|
+||VM creation errors must be handled properly|High||[#461](https://github.com/bwsw/cloudstack-ui/issues/461)|to do|
+||System must support a master password functionality|Low||[#420](https://github.com/bwsw/cloudstack-ui/issues/420)|to do|
+||ACS must be upgraded to 4.10|Low||[#414](https://github.com/bwsw/cloudstack-ui/issues/414)|to do|
+||System must support ACS 4.10 IPv6|Low||[#413](https://github.com/bwsw/cloudstack-ui/issues/413)|to do|
+||System must support ACS 4.10 VM snapshot|Low||[#412](https://github.com/bwsw/cloudstack-ui/issues/412)|to do|
+||System must support SAML authentication to login in Cloudstack through identity federations|Low||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
+||User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|Low||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
 
 
 
