@@ -17,11 +17,20 @@
 |12|User must have an opportunity to schedule repeating snapshots of the selected VM drive|High|Rel.1.0.7|[#49](https://github.com/bwsw/cloudstack-ui/issues/49)|done|
 |13|User must have an opportunity to use the WEB SSH plugin|High|Rel.1.0.7|[#289](https://github.com/bwsw/cloudstack-ui/issues/289)|done|
 |14|User must have an opportunity to use the Pulse plugin|High|Rel.1.0.7|[#290](https://github.com/bwsw/cloudstack-ui/issues/290)|done|
-||User must have an opportunity to see both spare and attached drives in the section "Disks"|High|Rel.1.0.9|[#416](https://github.com/bwsw/cloudstack-ui/issues/416)|to do|
-||User must have an opportunity to use "Cross-zone" option in zone filter in the Images section|High|Rel.1.0.9|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
+|15|User must have an opportunity to see both spare and attached drives in the section "Storage"|High|Rel.1.49.9|[#416](https://github.com/bwsw/cloudstack-ui/issues/416)|done|
+|16|Domain admins must have an opportunity to switch account and domain resources|High|Rel.1.49.9|[#426](https://github.com/bwsw/cloudstack-ui/issues/426)|done|
+|17|Password resetting in VM details must be disabled if there is no password enabled for selected template|High|Rel.1.49.10|[#465](https://github.com/bwsw/cloudstack-ui/issues/465)|done|
+|17|Password resetting in VM details must be disabled if there is no password enabled for selected template|High|Rel.1.49.10|[#465](https://github.com/bwsw/cloudstack-ui/issues/465)|done|
+|18|User must have an opportunity to comment SSH-keypair to add necessary semantics|High|Rel.1.49.10|[#235](https://github.com/bwsw/cloudstack-ui/issues/235)|to do|
+|19|Snapshots must be marked as deleted if disks were deleted|High|Rel.1.49.10|[#256](https://github.com/bwsw/cloudstack-ui/issues/256)|to do|
+|20|User must have an opportunity to manage system tags in VM sidebar|High|Rel.1.49.10|[#261](https://github.com/bwsw/cloudstack-ui/issues/261)|to do|
+|20|User must have an opportunity to manage shared Security groups|High|Rel.1.49.10|[#326](https://github.com/bwsw/cloudstack-ui/issues/326)|to do|
+|21|User must have an opportunity to group and filter templates by different characteristics|High|Rel.1.49.10|[#429](https://github.com/bwsw/cloudstack-ui/issues/429)|to do|
+|22|User must have an opportunity to filter disks by root and data|High|Rel.1.49.10|[#485](https://github.com/bwsw/cloudstack-ui/issues/485)|to do|
+||Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|High|Rel.1.49.10|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
 ||System must support SAML authentication to login in Cloudstack through identity federations|||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
 ||User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
-||Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|||[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
+
 
 
 
