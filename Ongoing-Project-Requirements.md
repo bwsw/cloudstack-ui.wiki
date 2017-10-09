@@ -29,7 +29,7 @@
 |24|A modal dialog with a login, password and a link to the specified url must be opened if VM has been created from template with auth mode HTTP|High|Rel.1.49.11|[#435](https://github.com/bwsw/cloudstack-ui/issues/435)|done|
 ||User must have an opportunity to manage system tags in VM sidebar|High|Rel.1.49.|[#261](https://github.com/bwsw/cloudstack-ui/issues/261)|to do|
 ||User must have an opportunity to group and filter templates by different characteristics|High|Rel.1.49.|[#429](https://github.com/bwsw/cloudstack-ui/issues/429)|to do|
-||User must have an opportunity to set service offering classes in config|High|Rel.1.49.10|[#498](https://github.com/bwsw/cloudstack-ui/issues/498)|to do|
+||User must have an opportunity to set service offering classes in config|High|Rel.1.49.|[#498](https://github.com/bwsw/cloudstack-ui/issues/498)|to do|
 ||Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|High|Rel.1.49.|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
 ||User must have an opportunity to see Disk offering details during VM creation|High||[#501](https://github.com/bwsw/cloudstack-ui/issues/501)|to do|
 ||User must have an opportunity to see Service offering details during VM creation and in VM details sidebar|High||[#502](https://github.com/bwsw/cloudstack-ui/issues/502)|to do|
