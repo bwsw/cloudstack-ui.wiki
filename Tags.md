@@ -1,4 +1,4 @@
-Cloudstack UI uses tags to implement some of its features. Tags used by Cloudstack UI are prefixed with `csui`, while tags used by Cloudstack UI extensions are prefixed with `csext`. Below is the list of all tags used by Cloudstack UI and Cloudstack UI extensions:
+Cloudstack UI uses tags to implement some of its features. Tags used by Cloudstack UI are prefixed with `csui`. Below is the list of all tags used by Cloudstack UI:
 
 | Tag   | Values  | Description   |
 |-------------------------------- |-------------------------------------------  |-------------------------------------------------------------------------------------------------------------------------------------------  |
@@ -16,9 +16,13 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   |
 | csui.vm.color   | hexcolor;hexcolor  | Color of a virtual machine. First part is card color, second part is text color (e.g. "#000000;#FFFFFF")   |
 | csui.vm.description   | text  | Virtual machine description   |
+| csui.vm.password   | text  | Virtual machine password   |
 | csui.vm.group   | text  | Virtual machine group. Replaces native instance groups  |
 | csui.volume.description   | text  | Volume description  |
 | csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  |
-| csext.webshell.auth-mode  | "SSH"   | Virtual machine with auth-mode=SSH is accessible via WebShell   |
-| csext.webshell.port   | number  | SSH connection port   |
-| csext.webshell.user   | text  | SSH user name   |
+| csui.vm.auth-mode  | "SSH", "HTTP" or both | Virtual machine with auth-mode=SSH  is accessible via WebShell   |
+| csui.vm.http.protocol   | "HTTP" or "HTTPS"  | Virtual machine connection protocol  |
+| csui.vm.http.port   | number  | HTTP connection port  |
+| csui.vm.http.path | text | Virtual machine connection path |
+| csui.vm.http.login | text | Virtual machine connection login |
+| csui.vm.http.password | text | Virtual machine connection password |
