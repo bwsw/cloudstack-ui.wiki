@@ -21,8 +21,8 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.volume.description   | text  | Volume description  |
 | csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  |
 | csui.vm.auth-mode  | "SSH", "HTTP" or both | Virtual machine with auth-mode=SSH  is accessible via WebShell   |
-| csui.vm.http.protocol   | "HTTP" or "HTTPS"  | Virtual machine connection protocol  |
-| csui.vm.http.port   | number  | HTTP connection port  |
-| csui.vm.http.path | text | Virtual machine connection path |
-| csui.vm.http.login | text | Virtual machine connection login |
-| csui.vm.http.password | text | Virtual machine connection password |
+| csui.vm.http.protocol   | "HTTP" or "HTTPS"  | Virtual machine HTTP connection protocol  |
+| csui.vm.http.port   | number  | Virtual machine HTTP connection port  |
+| csui.vm.http.path | text | Virtual machine HTTP connection path |
+| csui.vm.http.login | text | Virtual machine HTTP connection login |
+| csui.vm.http.password | text | Virtual machine HTTP connection password |
