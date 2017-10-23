@@ -27,22 +27,11 @@
 |22|VNC console must be opened if VM has been created from ISO|High|Rel.1.49.11|[#433](https://github.com/bwsw/cloudstack-ui/issues/433)|done|
 |23|A modal dialog with a password and a button to open a webshell/native NoVNC console must be opened if VM has been created from template with SSH auth mode|High|Rel.1.49.11|[#434](https://github.com/bwsw/cloudstack-ui/issues/434)|done|
 |24|A modal dialog with a login, password and a link to the specified url must be opened if VM has been created from template with auth mode HTTP|High|Rel.1.49.11|[#435](https://github.com/bwsw/cloudstack-ui/issues/435)|done|
-||User must have an opportunity to manage system tags in VM sidebar|High|Rel.1.49.|[#261](https://github.com/bwsw/cloudstack-ui/issues/261)|to do|
-||User must have an opportunity to group and filter templates by different characteristics|High|Rel.1.49.|[#429](https://github.com/bwsw/cloudstack-ui/issues/429)|to do|
-||User must have an opportunity to set service offering classes in config|High|Rel.1.49.|[#498](https://github.com/bwsw/cloudstack-ui/issues/498)|to do|
-||Templates and ISOs which are available in multiple zones should be grouped together in a cross-zone section|High|Rel.1.49.|[#113](https://github.com/bwsw/cloudstack-ui/issues/113)|to do|
-||User must have an opportunity to see Disk offering details during VM creation|High||[#501](https://github.com/bwsw/cloudstack-ui/issues/501)|to do|
-||User must have an opportunity to see Service offering details during VM creation and in VM details sidebar|High||[#502](https://github.com/bwsw/cloudstack-ui/issues/502)|to do|
-||User must have an opportunity to see Zone details during VM creation|High||[#503](https://github.com/bwsw/cloudstack-ui/issues/503)|to do|
-||User must have an opportunity to set session timeout in Settings from config|High||[#500](https://github.com/bwsw/cloudstack-ui/issues/500)|to do|
-||VM creation errors must be handled properly|High||[#461](https://github.com/bwsw/cloudstack-ui/issues/461)|to do|
-||System must support a master password functionality|Low||[#420](https://github.com/bwsw/cloudstack-ui/issues/420)|to do|
-||ACS must be upgraded to 4.10|Low||[#414](https://github.com/bwsw/cloudstack-ui/issues/414)|to do|
-||System must support ACS 4.10 IPv6|Low||[#413](https://github.com/bwsw/cloudstack-ui/issues/413)|to do|
-||System must support ACS 4.10 VM snapshot|Low||[#412](https://github.com/bwsw/cloudstack-ui/issues/412)|to do|
-||System must support SAML authentication to login in Cloudstack through identity federations|Low||[#95](https://github.com/bwsw/cloudstack-ui/issues/95)|to do|
-||User must have an opportunity to upload templates from local button that is gotten in ACS 4.7 and up|Low||[#102](https://github.com/bwsw/cloudstack-ui/issues/102)|to do|
-
+|25|A user must have an opportunity to manage passwords for VMs|High|Rel.1.49.12|[#527](https://github.com/bwsw/cloudstack-ui/issues/527)|done|
+|26|A user must have an opportunity to view and edit Security Groups rules|High|Rel.1.49.12|[#506](https://github.com/bwsw/cloudstack-ui/issues/506)|done|
+|27|A user must have an opportunity to view all shared Security Groups in VM sidebar|High|Rel.1.49.12|[#560](https://github.com/bwsw/cloudstack-ui/issues/560)|done|
+|28|The system must inform a user that additional disks are not necessary in Storage view when he has no VMs created|High|Rel.1.49.12|[#491](https://github.com/bwsw/cloudstack-ui/issues/491)|done|
+|29|A domain administrator must have an opportunity to manage accounts|High|Rel.1.49.12|[#526](https://github.com/bwsw/cloudstack-ui/issues/526)|done|
 
 
 
