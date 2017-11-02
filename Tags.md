@@ -26,3 +26,13 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.vm.http.path | text | Virtual machine HTTP connection path | VM |
 | csui.vm.http.login | text | Virtual machine HTTP connection login | VM |
 | csui.vm.http.password | text | Virtual machine HTTP connection password | VM |
+
+<style>
+table:nth-of-type(1) {
+    display:table;
+    width:100%;
+}
+table:nth-of-type(1) th:nth-of-type(2) {
+    width:10%;
+}
+</style>
