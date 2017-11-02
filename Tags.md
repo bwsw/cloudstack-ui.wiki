@@ -16,13 +16,13 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.volume.description   | text  | Volume description  | Volume |
 | csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  | Volume |
 | csui.template.download-url  | url   | Download URL of a template  | Template |
-| csui.vm.color   | hexcolor;hexcolor  | Color of a virtual machine. First part is card color, second part is text color (e.g. "#000000;#FFFFFF")   | Virtual Machine |
-| csui.vm.description   | text  | Virtual machine description   | Virtual Machine |
-| csui.vm.password   | text  | Virtual machine password   | Virtual Machine |
-| csui.vm.group   | text  | Virtual machine group. Replaces native instance groups  | Virtual Machine |
-| csui.vm.auth-mode  | "SSH", "HTTP" or both | Virtual machine with auth-mode=SSH  is accessible via WebShell   | Virtual Machine |
-| csui.vm.http.protocol   | "HTTP" or "HTTPS"  | Virtual machine HTTP connection protocol  | Virtual Machine |
-| csui.vm.http.port   | number  | Virtual machine HTTP connection port  | Virtual Machine |
-| csui.vm.http.path | text | Virtual machine HTTP connection path | Virtual Machine |
-| csui.vm.http.login | text | Virtual machine HTTP connection login | Virtual Machine |
-| csui.vm.http.password | text | Virtual machine HTTP connection password | Virtual Machine |
+| csui.vm.color   | hexcolor;hexcolor  | Color of a virtual machine. First part is card color, second part is text color (e.g. "#000000;#FFFFFF")   | VM |
+| csui.vm.description   | text  | Virtual machine description   | VM |
+| csui.vm.password   | text  | Virtual machine password   | VM |
+| csui.vm.group   | text  | Virtual machine group. Replaces native instance groups  | VM |
+| csui.vm.auth-mode  | "SSH", "HTTP" or both | Virtual machine with auth-mode=SSH  is accessible via WebShell   | VM |
+| csui.vm.http.protocol   | "HTTP" or "HTTPS"  | Virtual machine HTTP connection protocol  | VM |
+| csui.vm.http.port   | number  | Virtual machine HTTP connection port  | VM |
+| csui.vm.http.path | text | Virtual machine HTTP connection path | VM |
+| csui.vm.http.login | text | Virtual machine HTTP connection login | VM |
+| csui.vm.http.password | text | Virtual machine HTTP connection password | VM |
