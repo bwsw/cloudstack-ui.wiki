@@ -2,7 +2,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 
 | Tag   | Values  | Description   | Scope |
 |-------------------------------- |-------------------------------------------  |------------------------- |-------------------------------- |
-| status  | "removed"   | Entities with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  | Global |
+| status  | "removed"   | Entities with status=removed can be automatically deleted by [cs ui cleaner](https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/)  | Global |
 | csui.user.accent-color  | mdl color name  | Accent color of user interface  | User |
 | csui.user.ask-to-create-vm  | "true" or "false"   | Whether to ask if a user wants to create a new virtual machine if there aren't any    | User |
 | csui.user.ask-to-create-volume  | "true" or "false"   | Whether to ask if a user wants to create a new volume if there aren't any   | User |
