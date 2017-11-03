@@ -15,7 +15,7 @@
 15. Account filtering in all sections 
 16. Copy Log after VM creation [645](https://github.com/bwsw/cloudstack-ui/issues/645)
 17. Template/ISO Terms and Conditions Agreement [593](https://github.com/bwsw/cloudstack-ui/issues/593)
-18. Offering Compatibility Policy Enforcing [567](Offering Compatibility Policy Enforcing)
+18. Offering Compatibility Policy Enforcing [567](https://github.com/bwsw/cloudstack-ui/issues/567)
 19. List view / box view switch [7](https://github.com/bwsw/cloudstack-ui/issues/7)
 
 
