@@ -1,15 +1,5 @@
 Cloudstack UI uses tags to implement some of its features. Tags used by Cloudstack UI are prefixed with `csui`. Below is the list of all tags used by Cloudstack UI:
 
-<style>
-table:nth-of-type(1) {
-    display:table;
-    width:100%;
-}
-table:nth-of-type(1) th:nth-of-type(2) {
-    width:10%;
-}
-</style>
-
 | Tag   | Values  | Description   | Scope |
 |-------------------------------- |-------------------------------------------  |------------------------- |-------------------------------- |
 | status  | "removed"   | Entities with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  | Global |
