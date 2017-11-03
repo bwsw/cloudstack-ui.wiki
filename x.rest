@@ -14,4 +14,4 @@
  "csui.user.time-format", "'hour12' or 'hour24'", "Whether to use 12 or 24 hour format", "User"
  "csui.snapshot.description", "text", "Snapshot description", "Snapshot"
  "csui.volume.description", "text", "Volume description", "Volume"
- "csui.volume.status", "'removed'", "Volumes with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/", "Volume"
+ "csui.volume.status", "'removed'", "Volumes with status=removed can be automatically deleted by (cloudstack-ui cleaner)[https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/]", "Volume"
