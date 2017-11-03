@@ -14,7 +14,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   | User |
 | csui.snapshot.description   | text  | Snapshot description  | Snapshot |
 | csui.volume.description   | text  | Volume description  | Volume |
-| csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/  | Volume |
+| csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by [cs ui cleaner](https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/)  | Volume |
 | csui.template.download-url  | url   | Download URL of a template  | Template |
 | csui.vm.color   | hexcolor;hexcolor  | Color of a virtual machine. First part is card color, second part is text color (e.g. "#000000;#FFFFFF")   | VM |
 | csui.vm.description   | text  | Virtual machine description   | VM |
