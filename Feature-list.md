@@ -7,6 +7,9 @@
 |account_filtering|Account filtering for domain administrators|1.49.11 ([#305](https://github.com/bwsw/cloudstack-ui/issues/305))|1.49.13 ([#575](https://github.com/bwsw/cloudstack-ui/issues/575))||
 |account_creation|Account creation for domain administrators|1.49.14 ([#596](https://github.com/bwsw/cloudstack-ui/issues/596))|||
 |vm_creation_SG|Support assigning of many groups during VM creation|1.49.14 ([#591](https://github.com/bwsw/cloudstack-ui/issues/591))|||
+|vm_password_save|Save password for VM to VM tags|1.49.12 ([#572](https://github.com/bwsw/cloudstack-ui/issues/572))|||
+|vm_password_saveall|Save password for all VMs|1.49.12 ([#574](https://github.com/bwsw/cloudstack-ui/issues/574))|||
+|vm_password_show|Show password on demand|1.49.12 ([#573](https://github.com/bwsw/cloudstack-ui/issues/573))|||
 |list_box_view|List view / box view switch|1.49.14 ([#7](https://github.com/bwsw/cloudstack-ui/issues/7))|||
 
 
