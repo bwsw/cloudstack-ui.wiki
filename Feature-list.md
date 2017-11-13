@@ -10,6 +10,9 @@
 |account_filtering|Account filtering for domain administrators|1.49.11 ([#305](https://github.com/bwsw/cloudstack-ui/issues/305))|1.49.13 ([#575](https://github.com/bwsw/cloudstack-ui/issues/575))||
 |account_creation|Account creation for domain administrators|1.49.14 ([#596](https://github.com/bwsw/cloudstack-ui/issues/596))|||
 |vm_creation_SG|Support assigning of many groups during VM creation|1.49.14 ([#591](https://github.com/bwsw/cloudstack-ui/issues/591))|||
+|vm_postcreation_ISO|VM creation from ISO post action behaviour|1.49.11 ([#433](https://github.com/bwsw/cloudstack-ui/issues/433))|||
+|vm_postcreation_SSH|VM created from template with SSH auth mode|1.49.11 ([#434](https://github.com/bwsw/cloudstack-ui/issues/434))|||
+|vm_postcreation_HTTP|VM creation from template with auth mode HTTP|1.49.11 ([#435](https://github.com/bwsw/cloudstack-ui/issues/435))|||
 |vm_password_save|Save password for VM to VM tags|1.49.12 ([#572](https://github.com/bwsw/cloudstack-ui/issues/572))|||
 |vm_password_saveall|Save password for all VMs|1.49.12 ([#574](https://github.com/bwsw/cloudstack-ui/issues/574))|||
 |vm_password_show|Show password on demand|1.49.12 ([#573](https://github.com/bwsw/cloudstack-ui/issues/573))|||
