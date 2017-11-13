@@ -17,6 +17,6 @@
 |vm_password_saveall|Save password for all VMs|1.49.12 ([#574](https://github.com/bwsw/cloudstack-ui/issues/574))|||
 |vm_password_show|Show password on demand|1.49.12 ([#573](https://github.com/bwsw/cloudstack-ui/issues/573))|||
 |list_box_view|List view / box view switch|1.49.14 ([#7](https://github.com/bwsw/cloudstack-ui/issues/7))|||
-|vm_colorpicker|User can change a color of VM|?|1.49.12 ([#555](https://github.com/bwsw/cloudstack-ui/issues/555))||
+|vm_colorpicker|User can change a color of VM|?|1.49.11 ([#548](https://github.com/bwsw/cloudstack-ui/issues/548)) 1.49.12 ([#555](https://github.com/bwsw/cloudstack-ui/issues/555))||
 
 
