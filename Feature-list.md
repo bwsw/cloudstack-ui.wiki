@@ -1,5 +1,6 @@
-|ID|Feature|Rel. version (created)|Rel. version (modified)|Comment (Tech Writer)|
-|---|---|---|---|---|
+|ID|Feature|Rel. version (created)|Rel. version (modified)|Comment (Tech Writer)
+|-
+|<td colspan=5>Storage
 |storage_root_data|Distinct between root and data disks|?|1.49.13 ([#613](https://github.com/bwsw/cloudstack-ui/issues/613))||
 |images_agreement|Template/ISO Terms and Conditions Agreement|1.49.14 ([#593](https://github.com/bwsw/cloudstack-ui/issues/593))|||
 |firewall_shared|Support shared security groups|?|1.49.13 ([#644](https://github.com/bwsw/cloudstack-ui/issues/644))||
