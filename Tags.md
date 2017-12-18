@@ -16,6 +16,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.volume.description   | text  | Volume description  | Volume |
 | csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by [CS-UI Cleaner](https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/)  | Volume |
 | csui.template.download-url  | url   | Download URL of a template  | Template |
+| csui.template.group | text | Category to characterize the template | Template |
 | csui.template.agreement | text | Path to agreement file for template. Specify the language of the agreement, in the case, when agreements in two or more languages. Example: csui.template.agreement.ru | Template |
 | csui.vm.color   | hexcolor;hexcolor  | Color of a virtual machine. First part is card color, second part is text color (e.g. "#000000;#FFFFFF")   | VM |
 | csui.vm.description   | text  | Virtual machine description   | VM |
