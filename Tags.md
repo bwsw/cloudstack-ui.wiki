@@ -29,7 +29,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.vm.http.login | text | Virtual machine HTTP connection login | VM |
 | csui.vm.http.password | text | Virtual machine HTTP connection password | VM |
 | csui.terms.accepted | "true" | Agreement acception for usage of a template | VM |
-| csui.service-offering.class.\<offering-id>\ | string | Id of service offering class, which includes service offering | Account |
+| csui.service-offering.class.\<offering-id>\ | string | Ids of service offering class, which includes service offering | Account |
 | csui.service-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom service offering | Account |
 | csui.service-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom service offering | Account |
 | csui.service-offering.param.\<offering-id\>.memory | number | Memory size for custom service offering | Account |
