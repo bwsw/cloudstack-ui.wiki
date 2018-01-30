@@ -12,6 +12,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.primary-color   | mdl color name  | Primary color of user interface   | User |
 | csui.user.session-timeout   | number  | Period of inactivity in minutes after which logout will happen  | User |
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   | User |
+| csui.user.vm-keyboard-layout   | "us", "uk", "jp", "sc"  | Keyboard language for user's vms   | User |
 | csui.snapshot.description   | text  | Snapshot description  | Snapshot |
 | csui.volume.description   | text  | Volume description  | Volume |
 | csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by [CS-UI Cleaner](https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/)  | Volume |
