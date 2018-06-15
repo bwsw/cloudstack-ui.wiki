@@ -26,7 +26,6 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.template.agreement | text | Path to agreement file for template. Specify the language of the agreement, in the case, when agreements in two or more languages. Example: csui.template.agreement.ru | Template |
 | csui.vm.color   | hexcolor;hexcolor  | Color of a virtual machine. First part is card color, second part is text color (e.g. "#000000;#FFFFFF")   | VM |
 | csui.vm.description   | text  | Virtual machine description   | VM |
-| csui.vm.password   | text  | Virtual machine password   | VM |
 | csui.vm.group   | text  | Virtual machine group. Replaces native instance groups  | VM |
 | csui.vm.auth-mode  | "SSH", "HTTP" or both | Virtual machine with auth-mode=SSH  is accessible via WebShell   | VM |
 | csui.vm.http.protocol   | "HTTP" or "HTTPS"  | Virtual machine HTTP connection protocol  | VM |
@@ -34,9 +33,12 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.vm.http.path | text | Virtual machine HTTP connection path | VM |
 | csui.vm.http.login | text | Virtual machine HTTP connection login | VM |
 | csui.vm.http.password | text | Virtual machine HTTP connection password | VM |
-| csui.terms.accepted | "true" | Agreement acception for usage of a template | VM |
+| csui.agreement-accepted | "true" | Agreement acception for usage of a template in VM creation | VM |
+| csui.vm.password   | text  | Virtual machine password   | VM |
 | csui.service-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom service offering | Account |
 | csui.service-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom service offering | Account |
 | csui.service-offering.param.\<offering-id\>.memory | number | Memory size for custom service offering | Account |
 | csui.account.ssh-description | text | SSH key description | Account |
+| csui.security-group.type |  |  | Security group |
+
 
