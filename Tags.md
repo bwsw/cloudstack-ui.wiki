@@ -33,5 +33,5 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.service-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom service offering | Account |
 | csui.service-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom service offering | Account |
 | csui.service-offering.param.\<offering-id\>.memory | number | Memory size for custom service offering | Account |
-
+| csui.account.ssh-description | text | SSH key description | Account |
 
