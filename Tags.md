@@ -6,7 +6,7 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.accent-color  | mdl color name  | Accent color of user interface  | User |
 | csui.user.ask-to-create-vm  | "true" or "false"   | Whether to ask if a user wants to create a new virtual machine if there aren't any    | User |
 | csui.user.ask-to-create-volume  | "true" or "false"   | Whether to ask if a user wants to create a new volume if there aren't any   | User |
-| csui.user.save-password-for-all-vms  |  | An option to sav password for all VMs that will be created | User |
+| csui.user.save-password-for-all-vms  |  | An option to save password for all VMs that will be created | User |
 | csui.user.first-day-of-week   | "0" or "1"  | First day of week. "0" - Sunday, "1" - Monday   | User |
 | csui.user.lang  | "en" or "ru"  | Interface language  | User |
 | csui.user.last-vm-id   | number  | Id of the last virtual machine. Used to auto-fill the name of a new virtual machine    | User |
