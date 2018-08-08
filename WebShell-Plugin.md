@@ -21,7 +21,7 @@ Please configure `webShell` in the `extensions` section of the `config.json`
 ```
 `webShell.address` is the address of a WebShell backend. WebShell will not be available unless an address is specified.
 
-## Running `cloudstack-ui` docker container with webshell 
+### Running `cloudstack-ui` docker container with webshell 
 ```
 docker run -d -p 80:80 --name cloudstack-ui \
            ...
