@@ -13,8 +13,8 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.primary-color   | mdl color name  | Primary color of user interface   | User |
 | csui.user.session-timeout   | number  | Period of inactivity in minutes after which logout will happen  | User |
 | csui.user.ssh-description | text | SSH key description | User |
-| csui.user.show-sidenav | "true" or "false" | Sidenav (menu) status, open or closed | User | 
 | csui.user.show-system-tags | | An option to show or hide system tags in Tag tab of a sidebar | User |
+| csui.user.sidenav-visible | "true" or "false" | Sidenav (menu) status, open or closed | User | 
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   | User |
 | csui.user.theme   |   |    | User |
 | csui.user.navigation-order   |   |    | User |
