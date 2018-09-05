@@ -37,6 +37,9 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.vm.http.path | text | Virtual machine HTTP connection path | VM |
 | csui.vm.http.login | text | Virtual machine HTTP connection login | VM |
 | csui.vm.http.password | text | Virtual machine HTTP connection password | VM |
+| csui.vm.ssh.login   | number  | Virtual machine SSH connection login  | VM |
+| csui.vm.ssh.password   | number  | Virtual machine SSH connection password  | VM |
+| csui.vm.ssh.port   | number  | Virtual machine SSH connection port  | VM |
 | csui.agreement-accepted | "true" | Agreement acception for usage of a template in VM creation | VM |
 | csui.vm.password   | text  | Virtual machine password   | VM |
 | csui.account.ssh-description | text | SSH key description | Account |
