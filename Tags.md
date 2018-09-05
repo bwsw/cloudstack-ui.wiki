@@ -19,6 +19,9 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.theme   |   |    | User |
 | csui.user.navigation-order   |   |    | User |
 | csui.user.vm-keyboard-layout   | "us", "uk", "jp", "sc"  | Keyboard language for user's vms   | User |
+| csui.user.service-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom service offering | User |
+| csui.user.service-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom service offering | User |
+| csui.user.service-offering.param.\<offering-id\>.memory | number | Memory size for custom service offering | User |
 | csui.snapshot.description   | text  | Snapshot description  | Snapshot |
 | csui.volume.description   | text  | Volume description  | Volume |
 | csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by [CS-UI Cleaner](https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/)  | Volume |
@@ -36,9 +39,6 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.vm.http.password | text | Virtual machine HTTP connection password | VM |
 | csui.agreement-accepted | "true" | Agreement acception for usage of a template in VM creation | VM |
 | csui.vm.password   | text  | Virtual machine password   | VM |
-| csui.service-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom service offering | Account |
-| csui.service-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom service offering | Account |
-| csui.service-offering.param.\<offering-id\>.memory | number | Memory size for custom service offering | Account |
 | csui.account.ssh-description | text | SSH key description | Account |
 | csui.security-group.type |  |  | Security group |
 
