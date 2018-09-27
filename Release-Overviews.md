@@ -14,3 +14,5 @@
 [1.410.18EN](https://github.com/bwsw/cloudstack-ui/wiki/1.410.18-ReleaseNotes-En) | [1.410.18RU](https://github.com/bwsw/cloudstack-ui/wiki/1.410.18-ReleaseNotes-Ru)
 
 [1.410.19EN](https://github.com/bwsw/cloudstack-ui/wiki/1.410.19-ReleaseNotes-En) | [1.410.19RU](https://github.com/bwsw/cloudstack-ui/wiki/1.410.19-ReleaseNotes-Ru)
+
+[1.411.21EN](https://github.com/bwsw/cloudstack-ui/wiki/1.411.21-ReleaseNotes-En) | [1.411.21RU](https://github.com/bwsw/cloudstack-ui/wiki/1.411.21-ReleaseNotes-Ru)
