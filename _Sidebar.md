@@ -1,4 +1,4 @@
-1. [Changelog](https://github.com/bwsw/cloudstack-ui/wiki/Changelog)
+1. [Changelog](https://github.com/bwsw/cloudstack-ui/blob/master/CHANGELOG.md)
 2. [Release Overviews](https://github.com/bwsw/cloudstack-ui/wiki/Release-Overviews)
 3. [Plugins](https://github.com/bwsw/cloudstack-ui/wiki/Plugins)
    * [Pulse Plugin](https://github.com/bwsw/cloudstack-ui/wiki/Pulse-Plugin)
