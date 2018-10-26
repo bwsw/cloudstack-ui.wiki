@@ -3,6 +3,7 @@
 3. [Plugins](https://github.com/bwsw/cloudstack-ui/wiki/Plugins)
    * [Pulse Plugin](https://github.com/bwsw/cloudstack-ui/wiki/Pulse-Plugin)
    * [WebShell Plugin](https://github.com/bwsw/cloudstack-ui/wiki/WebShell-Plugin)
+   * [View Logs Plugin](https://github.com/bwsw/cloudstack-ui/wiki/View-Logs-Plugin)
 4. [Glossary](https://github.com/bwsw/cloudstack-ui/wiki/Glossary)
 5. [Supported Tags](/bwsw/cloudstack-ui/wiki/Tags)
 6. [CS UI version enumeration](https://github.com/bwsw/cloudstack-ui/wiki/CS-UI-version-enumeration)
