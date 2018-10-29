@@ -1,6 +1,6 @@
 _The page is under development!_
 
-When a VM is created from a template or ISO, all tags must be copied to VM. Certain tags are interpreted in a special way when a user wants to get an access to a VM.
+When a VM is created from a template or ISO, all template tags are be copied to VM. Certain tags are interpreted in a special way when a user wants to get access to a VM.
 
 There are three access modes currently supported: VNC, SSH, HTTP.
 
@@ -14,7 +14,7 @@ Another thing to know is a login which may differ from template to template, e.g
 
 ## SSH access mode
 
-This mode is the default option for Unix. This access mode is defined by template tags:
+This mode is the default option for Unix. This access mode is defined by the template tags:
 
 ```
 csui.vm.auth-mode = SSH
@@ -25,7 +25,7 @@ csui.vm.ssh.port = port
 
 ## HTTP access mode
 
-This mode is useful for templates with ready to use web systems deployed, like Wordpress, etc. It's regulated by next variables:
+This mode is useful for templates with ready to use web systems deployed, like Wordpress, etc. It's regulated by the next variables:
 
 ```
 csui.vm.auth-mode = HTTP
@@ -36,7 +36,7 @@ csui.vm.http.login =
 csui.vm.http.password =
 ```
 
-In certain cases all three access modes can coexist. E.g. for template tags:
+In certain cases all three access modes can coexist. E.g. for the template tags:
 ```
 csui.vm.auth-mode=HTTP,SSH
 csui.vm.http.protocol=HTTP
