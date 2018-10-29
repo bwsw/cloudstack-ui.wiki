@@ -6,5 +6,5 @@
    * [View Logs Plugin](https://github.com/bwsw/cloudstack-ui/wiki/View-Logs-Plugin)
 4. [Glossary](https://github.com/bwsw/cloudstack-ui/wiki/Glossary)
 5. [Supported Tags](/bwsw/cloudstack-ui/wiki/Tags)
-6. [Access VM: Supported Modes] (https://github.com/bwsw/cloudstack-ui/wiki/Access-VM:-Supported-Modes)
+6. [Access VM: Supported Modes](https://github.com/bwsw/cloudstack-ui/wiki/Access-VM:-Supported-Modes)
 7. [CS UI version enumeration](https://github.com/bwsw/cloudstack-ui/wiki/CS-UI-version-enumeration)
