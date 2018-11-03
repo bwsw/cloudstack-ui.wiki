@@ -8,7 +8,7 @@ There are three access modes currently supported: VNC, SSH, HTTP.
 
 This mode doesn't allow passing certain arguments inside and provided natively by CloudStack. VNC mode assumes that a user uses a local OS authentication method, e.g. console login for Unix, UI-based login for Windows. Anyway, a user needs to know certain credentials - a login and a password. 
 
-The templates may be password enabled, that is when created they generate a password and return it back. Basically, our system supports storing this password into `csui.vm.password`. 
+The templates may be password enabled, that is when created CloudStack generates a password and returns it back. Basically, our system supports storing this password into `csui.vm.password`. 
 
 Another thing to know is a login which may differ from template to template, e.g. in Windows - Administrator or even Администратор, for UNIX-based - root, administrator, ubuntu, centos, etc. It can be any name, actually. Users, when creating VMs, don't know that name beforehand. A user can use `csui.vm.login` to manage the function, so being set for a template or ISO that field must help a user to get acknowledged about what to type in the VNC console.
 
