@@ -10,9 +10,9 @@ To make the *View logs* section available, first, deploy the Log View plugin and
 
 ## Deployment Instructions
 
-Full instructions on the View Logs plugin deployment is presented at the [project page](https://github.com/bwsw/cloud-plugin-vm-logs#deployment).
+Full instructions on the Log View backend plugin deployment is presented at the [project page](https://github.com/bwsw/cloud-plugin-vm-logs#deployment).
 
-To enable the View Logs plugin you need to:
+To enable the Log View UI-plugin you need to:
 
 1. Install the backend plugin into CloudStack.
 2. Deploy necessary components: ElasticSearch, Filebeat, Logstash, Curator.
