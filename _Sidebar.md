@@ -3,7 +3,7 @@
 3. [Plugins](https://github.com/bwsw/cloudstack-ui/wiki/Plugins)
    * [Pulse Plugin](https://github.com/bwsw/cloudstack-ui/wiki/Pulse-Plugin)
    * [WebShell Plugin](https://github.com/bwsw/cloudstack-ui/wiki/WebShell-Plugin)
-   * [View Logs Plugin](https://github.com/bwsw/cloudstack-ui/wiki/View-Logs-Plugin)
+   * [LogView Plugin](https://github.com/bwsw/cloudstack-ui/wiki/Log-View-Plugin)
 4. [Glossary](https://github.com/bwsw/cloudstack-ui/wiki/Glossary)
 5. [Supported Tags](/bwsw/cloudstack-ui/wiki/Tags)
 6. [Access VM: Supported Modes](https://github.com/bwsw/cloudstack-ui/wiki/Access-VM:-Supported-Modes)
