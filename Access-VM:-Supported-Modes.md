@@ -8,7 +8,7 @@ There are three access modes currently supported: VNC, SSH, HTTP.
 
 Templates may be password enabled, so when a VM is created and started they generate a password and return it back. In case a VM is created as stopped, the password is generated at the VM start later. Basically, our system supports storing this password into the "csui.vm.password" tag. 
 
-Another thing a user should know is a login which may differ from template to template, e.g. in Windows - Administrator or even Администратор, for UNIX-based - root, administrator, ubuntu, centos, etc. It can be any name, actually. When creating VMs, users do not know that name beforehand. In the CloudStack-UI we implemented a feature - Access VM component - that helps a user to get acknowledged of the creadentials to type in in order to get access to the VM via VNC console. This component provides access credentials for those access modes that are enabled for a VM. See details [below](#Access-VM-component-in-CloudStack-UI).
+Another thing a user should know is a login which may differ from template to template, e.g. in Windows - Administrator or even Администратор, for UNIX-based - root, administrator, ubuntu, centos, etc. It can be any name, actually. When creating VMs, users do not know that name beforehand. In the CloudStack-UI we implemented a feature - Access VM component - that helps a user to get acknowledged of the credentials to type in to get access to the VM via VNC console. This component provides access credentials for those access modes that are enabled for a VM. See details [below](#Access-VM-component-in-CloudStack-UI).
 
 **SSH access mode**. This mode is the default option for Unix. This access mode is defined by template tags:
 ```
