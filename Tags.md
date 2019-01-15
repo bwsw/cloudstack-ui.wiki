@@ -13,10 +13,10 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.user.show-system-tags | | An option to show or hide system tags in Tag tab of a sidebar | User |
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   | User |
 | csui.user.theme   |   |    | User |
-| csui.user.vm-logs-filter   |   |    | User |
-| csui.user.vm-logs-show-last-messages   |   |    | User |
-| csui.user.vm-logs-show-last-minutes   |   |    | User |
-| csui.user.sidebar-width   |   |    | User |
+| csui.user.vm-logs-filter.<filter-parameter>   | text  |    | User |
+| csui.user.vm-logs-show-last-messages   | number | Number of last messages for log view  | User |
+| csui.user.vm-logs-show-last-minutes   | number | Number of minutes for log view | User |
+| csui.user.sidebar-width   | number  | Sidebar width | User |
 | csui.user.vm-keyboard-layout   | "us", "uk", "jp", "sc"  | Keyboard language for user's vms   | User |
 | csui.user.compute-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom compute offering | User |
 | csui.user.compute-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom compute offering | User |
