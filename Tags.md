@@ -3,25 +3,24 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | Tag   | Values  | Description   | Scope |
 |-------------------------------- |-------------------------------------------  |------------------------- |-------------------------------- |
 | status  | "removed"   | Entities with status=removed can be automatically deleted by [CS-UI Cleaner](https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/)  | Global |
-| csui.user.accent-color  | mdl color name  | Accent color of user interface  | User |
 | csui.user.ask-to-create-vm  | "true" or "false"   | Whether to ask if a user wants to create a new virtual machine if there aren't any    | User |
 | csui.user.ask-to-create-volume  | "true" or "false"   | Whether to ask if a user wants to create a new volume if there aren't any   | User |
 | csui.user.save-password-for-all-vms  |  | An option to save password for all VMs that will be created | User |
 | csui.user.first-day-of-week   | "0" or "1"  | First day of week. "0" - Sunday, "1" - Monday   | User |
 | csui.user.lang  | "en" or "ru"  | Interface language  | User |
 | csui.user.last-vm-id   | number  | Id of the last virtual machine. Used to auto-fill the name of a new virtual machine    | User |
-| csui.user.primary-color   | mdl color name  | Primary color of user interface   | User |
 | csui.user.session-timeout   | number  | Period of inactivity in minutes after which logout will happen  | User |
-| csui.user.ssh-description | text | SSH key description | User |
 | csui.user.show-system-tags | | An option to show or hide system tags in Tag tab of a sidebar | User |
-| csui.user.sidenav-visible | "true" or "false" | Sidenav (menu) status, open or closed | User | 
 | csui.user.time-format   | "hour12" or "hour24"  | Whether to use 12 or 24 hour format   | User |
 | csui.user.theme   |   |    | User |
-| csui.user.navigation-order   |   |    | User |
+| csui.user.vm-logs-filter   |   |    | User |
+| csui.user.vm-logs-show-last-messages   |   |    | User |
+| csui.user.vm-logs-show-last-minutes   |   |    | User |
+| csui.user.sidebar-width   |   |    | User |
 | csui.user.vm-keyboard-layout   | "us", "uk", "jp", "sc"  | Keyboard language for user's vms   | User |
-| csui.user.service-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom service offering | User |
-| csui.user.service-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom service offering | User |
-| csui.user.service-offering.param.\<offering-id\>.memory | number | Memory size for custom service offering | User |
+| csui.user.compute-offering.param.\<offering-id\>.cpuNumber | number | Number of CPU for custom compute offering | User |
+| csui.user.compute-offering.param.\<offering-id\>.cpuSpeed | number | Speed of CPU for custom compute offering | User |
+| csui.user.compute-offering.param.\<offering-id\>.memory | number | Memory size for custom compute offering | User |
 | csui.snapshot.description   | text  | Snapshot description  | Snapshot |
 | csui.volume.description   | text  | Volume description  | Volume |
 | csui.volume.status  | "removed"   | Volumes with status=removed can be automatically deleted by [CS-UI Cleaner](https://hub.docker.com/r/bwsw/cloudstack-ui-cleaner/)  | Volume |
