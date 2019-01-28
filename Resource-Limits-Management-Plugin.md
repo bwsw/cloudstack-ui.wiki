@@ -18,7 +18,7 @@ In general, to enable the Resource Limits Management UI-plugin you will need to:
 
 * Install and configure the µAPI Gateway backend plugin in CloudStack.
 * Deploy the Resource Limits Management backend plugin.
-* Enable and configure the UI extension via the config.json file (see below or in the [configuration guide](https://github.com/bwsw/cloudstack-ui/blob/master/config-guide.md#resource-limits-plugin)).
+* Enable and configure the UI extension via the ``config.json`` file (see below or in the [configuration guide](https://github.com/bwsw/cloudstack-ui/blob/master/config-guide.md#resource-limits-plugin)).
 
 # Resource Limits Management Configurations
 
