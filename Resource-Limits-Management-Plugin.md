@@ -1,6 +1,6 @@
 # Overview
 
-We introduced a new plugin that allows domain administrators to manage resource quotas, and users to change resource limits within the quotas set by Administrator. The extension helps a user to reasonably utilize resources and avoid such situations when one has extra resources that are not used but accounted in billing. Having access to the resource limits, a user does not need to request an administrator for limit change as it was previously. With the new plugin, a user can do it oneself. 
+We introduced a new plugin that allows Domain Administrators to manage resource quotas, and users to change resource limits within the quotas set by Administrator. The extension helps a user to reasonably utilize resources and avoid such situations when one has extra resources that are not used but accounted in billing. Having access to the resource limits, a user does not need to request an administrator for limit change as it was previously. With the new plugin, a user can do it oneself. 
 
 The extension uses 2 backend plugins:
 * [the µAPI Gateway plugin](https://git.bw-sw.com/cloudstack-ecosystem/cloud-plugin-ugw) that we developed to allow extending CloudStack by developing plugins for it in any programming language.
