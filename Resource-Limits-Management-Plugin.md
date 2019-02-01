@@ -10,6 +10,14 @@ Follow the provided links to get detailed deployment instructions for the plugin
 
 After the backend plugins are deployed and configured, it is time to enable and configure the Resource Limits Management UI-plugin via the ``config.json`` file (see the [configuration guide](https://github.com/bwsw/cloudstack-ui/blob/master/config-guide.md#resource-limits-plugin)). Once the UI-plugin is activated, users and administrators get access to resource management via the UI. 
 
+The *Resource quotas* section is available for Administrators:
+
+![](https://github.com/bwsw/cloudstack-ui/blob/master/screens/RN_Quotas.png)
+
+The *Update resources* option is available for users:
+
+![](https://github.com/bwsw/cloudstack-ui/blob/master/screens/RN_RequestResources.png)
+
 # Plugin Deployment
 
 The detailed instructions on the backend plugins deployment are presented at the project pages (at the above links) if you have access to them.
