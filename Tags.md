@@ -40,9 +40,11 @@ Cloudstack UI uses tags to implement some of its features. Tags used by Cloudsta
 | csui.vm.ssh.password   | text  | Virtual machine SSH connection password  | VM |
 | csui.vm.ssh.port   | number  | Virtual machine SSH connection port  | VM |
 | csui.agreement-accepted | "true" | Agreement acception for usage of a template in VM creation | VM |
-| csui.vm.password   | text  | Virtual machine password   | VM |
-| csui.vm.login      | text  | Virtual machine console login | VM |
+| csui.vm.password   | text  | Virtual machine default password   | VM |
+| csui.vm.login      | text  | Virtual machine default login | VM |
 | csui.account.ssh-description | text | SSH key description | Account |
 | csui.security-group.type |  |  | Security group |
 
-
+Priority for logins and passwords:
+1. `csui.vm.{ssh, http}.{login, password}`
+2. `csui.vm.{login, password}`
